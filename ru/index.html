@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Условия использования и Политика конфиденциальности для приложения Помощник Логопеда, приложения для логопедии от SpeeNeeds.">
+    <meta name="keywords" content="Помощник Логопеда, логопедия, условия использования, политика конфиденциальности, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="Политики Помощник Логопеда">
+    <title>Условия использования и Политика конфиденциальности – Помощник Логопеда</title>
+
+    <!-- Google Fonts (Noto Sans) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 4px 12px rgba(0,0,0,.06);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Noto Sans', sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 12px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px 120px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 700;
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.1rem; }
+        .hero svg {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1100px;
+            margin: -60px auto 60px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 32px;
+            margin-bottom: 32px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.5rem;
+            color: var(--primary-200);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.3rem; }
+        .card h3 {
+            font-size: 1.2rem;
+            color: var(--dark-800);
+            margin: 1.5rem 0 1rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 16px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 12px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 6px;
+            font-size: 0.5rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #64748b;
+            padding: 40px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 8px 20px rgba(0,0,0,.08);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 60px 16px 100px; }
+            .hero h1 { font-size: 2rem; }
+            .container { padding: 0 16px; }
+            .card { padding: 24px; }
+            nav ul { flex-direction: column; align-items: center; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.3rem; }
+            .hero p { font-size: 1rem; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Разделы политики">
+        <ul>
+            <li><a href="#terms">Условия использования</a></li>
+            <li><a href="#privacy">Политика конфиденциальности</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>Условия использования и Политика конфиденциальности</h1>
+        <p>Последнее обновление: 20 мая 2025 г.</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. Условия использования -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. Условия использования</h2>
+            <h3>1.1 Обзор и область применения</h3>
+            <p>
+                Настоящие Условия использования регулируют использование приложения <strong>Помощник Логопеда</strong> (далее “Приложение”), предлагаемого <strong>SpeeNeeds</strong> (далее “Поставщик услуг”). Помощник Логопеда — это приложение для логопедии на основе подписки, предназначенное для родителей детей с особыми потребностями или трудностями с речью, а также для специалистов в этой области. Используя Приложение, вы соглашаетесь с этими условиями.
+            </p>
+            <h3>1.2 Подписки и доступ</h3>
+            <p>
+                Помощник Логопеда — это приложение на основе подписки. Подписка на любой план (различающийся только по длительности) предоставляет полный доступ ко всему контенту, включая упражнения для логопедии, карточки и инструменты управления сеансами. Подписки управляются через App Store от Apple и подчиняются их условиям.
+            </p>
+            <h3>1.3 Поведение пользователей</h3>
+            <ul>
+                <li>Используйте Приложение только в законных целях.</li>
+                <li>Не пытайтесь проводить обратную разработку, модифицировать или распространять Приложение.</li>
+                <li>Уважайте интеллектуальную собственность SpeeNeeds и других пользователей.</li>
+            </ul>
+            <h3>1.4 Интеллектуальная собственность</h3>
+            <p>
+                Весь контент, включая экраны, дизайн, упражнения для логопедии, методы управления сеансами, карточки и стили презентации, является исключительной интеллектуальной собственностью <strong>SpeeNeeds</strong>. Это включает весь текст, графику, аудио и программное обеспечение в Приложении.
+            </p>
+            <p><strong>Без письменного согласия SpeeNeeds строго запрещено:</strong></p>
+            <ul>
+                <li>Копировать, воспроизводить или распространять любую часть контента Приложения.</li>
+                <li>Использовать концепции, функции или контент Приложения в конкурирующих продуктах.</li>
+                <li>Распространять или изменять контент в любом формате, включая цифровые или физические носители.</li>
+            </ul>
+            <p>
+                Контент, созданный пользователями (например, пользовательские карточки), остается собственностью пользователя, но не может использоваться для создания производных работ или конкурирующих продуктов. Нарушение этих условий приведет к юридическим действиям в соответствии с действующим законодательством.
+            </p>
+            <h3>1.5 Прекращение доступа</h3>
+            <p>
+                SpeeNeeds оставляет за собой право приостановить или прекратить доступ к Приложению для пользователей, нарушающих настоящие Условия использования или участвующих в вредоносном поведении.
+            </p>
+            <h3>1.6 Изменения в этих Условиях</h3>
+            <p>
+                SpeeNeeds может периодически обновлять настоящие Условия использования. Последняя версия будет доступна на этой странице и/или в описании в App Store от Apple. Продолжение использования Приложения после обновлений означает согласие с новыми условиями.
+            </p>
+            <h3>1.7 Свяжитесь с нами</h3>
+            <p>
+                По вопросам, связанным с настоящими Условиями использования, свяжитесь с нами по адресу <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> или через Telegram по адресу <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+
+        <!-- 2. Политика конфиденциальности -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. Политика конфиденциальности</h2>
+            <h3>2.1 Сбор информации</h3>
+            <p>
+                Приложение <strong>Помощник Логопеда не собирает личные данные</strong> пользователей. Приложение работает полностью в автономном режиме после установки, и никакие пользовательские данные (например, IP-адрес, информация об устройстве или аналитика использования) не собираются, не хранятся и не передаются.
+            </p>
+            <h3>2.2 Автономная работа</h3>
+            <p>
+                Все функции, включая упражнения для логопедии и распознавание речи, выполняются локально на вашем устройстве. Никакие данные не покидают ваше устройство, что исключает риски конфиденциальности, связанные с сетью.
+            </p>
+            <h3>2.3 Разрешения</h3>
+            <ul>
+                <li><strong>Микрофон</strong>: Используется локально для записи голоса для упражнений по логопедии.</li>
+                <li><strong>Фото и медиа</strong>: Позволяет добавлять пользовательский контент в карточки, сохраняемые локально.</li>
+                <li><strong>Распознавание речи</strong>: Анализирует произношение локально в реальном времени.</li>
+            </ul>
+            <p>Разрешения используются исключительно для основных функций и никогда не используются для маркетинга или обмена данными.</p>
+            <h3>2.4 Доступ третьих лиц</h3>
+            <p>
+                Помощник Логопеда не передает данные третьим лицам, поскольку данные не собираются. Приложение не использует SDK третьих лиц, аналитику или рекламные сервисы.
+            </p>
+            <h3>2.5 Конфиденциальность детей</h3>
+            <p>
+                Приложение предназначено для родителей и специалистов, а не непосредственно для детей. Мы сознательно не собираем личную информацию от детей младше 13 лет. Если вы считаете, что ребенок использовал Приложение, свяжитесь с нами по адресу <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a>, чтобы устранить любые проблемы. В некоторых юрисдикциях пользователи должны быть не моложе 16 лет или иметь согласие родителей.
+            </p>
+            <h3>2.6 Хранение и удаление данных</h3>
+            <p>
+                Поскольку данные не собираются, хранения данных не происходит. Контент, предоставленный пользователем (например, пользовательские карточки), сохраняется локально и может быть удален при удалении Приложения.
+            </p>
+            <h3>2.7 Безопасность</h3>
+            <p>
+                Весь контент хранится локально на вашем устройстве с использованием стандартных мер безопасности на уровне устройства. SpeeNeeds применяет меры защиты для обеспечения целостности Приложения.
+            </p>
+            <h3>2.8 Права в зависимости от юрисдикции</h3>
+            <p>
+                Помощник Логопеда соответствует глобальным законам о конфиденциальности, включая GDPR (ЕС) и CCPA/CPRA (Калифорния). Поскольку личные данные не собираются, большинство прав (например, доступ, удаление, переносимость) не применимы. Тем не менее:
+            </p>
+            <ul>
+                <li><strong>GDPR</strong>: Вы можете связаться с нами, чтобы подтвердить, что данные не хранятся, или подать жалобу в местный надзорный орган.</li>
+                <li><strong>CCPA/CPRA</strong>: Жители Калифорнии могут подтвердить, что личная информация не собирается и не передается. Свяжитесь с нами, чтобы воспользоваться своими правами.</li>
+                <li><strong>CalOPPA</strong>: Приложение не реагирует на сигналы “Не отслеживать”, поскольку отслеживание не проводится.</li>
+            </ul>
+            <p>
+                Для дополнительных условий ознакомьтесь с <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Стандартным лицензионным соглашением конечного пользователя Apple (EULA)</a>.
+            </p>
+            <h3>2.9 Свяжитесь с нами</h3>
+            <p>
+                По вопросам, связанным с настоящей Политикой конфиденциальности, свяжитесь с нами по адресу <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> или через Telegram по адресу <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        © 2025 SpeeNeeds. Все права защищены.
+    </footer>
+</body>
+</html>

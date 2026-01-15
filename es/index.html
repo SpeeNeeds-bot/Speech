@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Términos de Uso y Política de Privacidad para la aplicación Asistente de Logopeda, una aplicación de terapia del habla por SpeeNeeds.">
+    <meta name="keywords" content="Asistente de Logopeda, terapia del habla, términos de uso, política de privacidad, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="Políticas de Asistente de Logopeda">
+    <title>Términos de Uso y Política de Privacidad – Asistente de Logopeda</title>
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 4px 12px rgba(0,0,0,.06);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 12px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px 120px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 800;
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.1rem; }
+        .hero svg {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1100px;
+            margin: -60px auto 60px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 32px;
+            margin-bottom: 32px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.5rem;
+            color: var(--primary-200);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.3rem; }
+        .card h3 {
+            font-size: 1.2rem;
+            color: var(--dark-800);
+            margin: 1.5rem 0 1rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 16px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 12px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 6px;
+            font-size: 0.5rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #64748b;
+            padding: 40px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 8px 20px rgba(0,0,0,.08);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 60px 16px 100px; }
+            .hero h1 { font-size: 2rem; }
+            .container { padding: 0 16px; }
+            .card { padding: 24px; }
+            nav ul { flex-direction: column; align-items: center; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.3rem; }
+            .hero p { font-size: 1rem; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Secciones de políticas">
+        <ul>
+            <li><a href="#terms">Términos de Uso</a></li>
+            <li><a href="#privacy">Política de Privacidad</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>Términos de Uso y Política de Privacidad</h1>
+        <p>Última actualización: 20 de mayo de 2025</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. Términos de Uso -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. Términos de Uso</h2>
+            <h3>1.1 Descripción General y Alcance</h3>
+            <p>
+                Estos Términos de Uso rigen el uso de la aplicación <strong>Asistente de Logopeda</strong> (la “Aplicación”) ofrecida por <strong>SpeeNeeds</strong> (el “Proveedor de Servicios”). Asistente de Logopeda es una aplicación de terapia del habla basada en suscripción diseñada para padres de niños con necesidades especiales o dificultades del habla y para especialistas en el campo. Al usar la Aplicación, aceptas estos términos.
+            </p>
+            <h3>1.2 Suscripciones y Acceso</h3>
+            <p>
+                Asistente de Logopeda es una aplicación basada en suscripción. Suscribirse a cualquier plan (que difiere solo en duración) otorga acceso completo a todo el contenido, incluyendo ejercicios de terapia, tarjetas flash y herramientas de gestión de sesiones. Las suscripciones se gestionan a través de la App Store de Apple y están sujetas a sus términos.
+            </p>
+            <h3>1.3 Conducta del Usuario</h3>
+            <ul>
+                <li>Usa la Aplicación solo para fines legales.</li>
+                <li>No intentes realizar ingeniería inversa, modificar o distribuir la Aplicación.</li>
+                <li>Respeta la propiedad intelectual de SpeeNeeds y otros usuarios.</li>
+            </ul>
+            <h3>1.4 Propiedad Intelectual</h3>
+            <p>
+                Todo el contenido, incluidas pantallas, diseños, ejercicios de terapia, métodos de gestión de sesiones, tarjetas flash y estilos de presentación, es propiedad intelectual exclusiva de <strong>SpeeNeeds</strong>. Esto incluye todo el texto, gráficos, audio y software dentro de la Aplicación.
+            </p>
+            <p><strong>Está estrictamente prohibido sin el consentimiento por escrito de SpeeNeeds:</strong></p>
+            <ul>
+                <li>Copiar, reproducir o redistribuir cualquier parte del contenido de la Aplicación.</li>
+                <li>Usar los conceptos, características o contenido de la Aplicación en productos competidores.</li>
+                <li>Distribuir o modificar contenido en cualquier medio, incluidos formatos digitales o físicos.</li>
+            </ul>
+            <p>
+                El contenido generado por el usuario (por ejemplo, tarjetas flash personalizadas) sigue siendo propiedad del usuario, pero no puede usarse para crear trabajos derivados o productos competidores. Las violaciones de estos términos resultarán en acciones legales conforme a las leyes aplicables.
+            </p>
+            <h3>1.5 Terminación</h3>
+            <p>
+                SpeeNeeds se reserva el derecho de suspender o terminar el acceso a la Aplicación para usuarios que violen estos Términos de Uso o participen en comportamientos perjudiciales.
+            </p>
+            <h3>1.6 Cambios en Estos Términos</h3>
+            <p>
+                SpeeNeeds puede actualizar estos Términos de Uso periódicamente. La versión más reciente estará disponible en esta página y/o en la lista de la App Store de Apple. El uso continuado de la Aplicación después de las actualizaciones constituye la aceptación de los nuevos términos.
+            </p>
+            <h3>1.7 Contáctanos</h3>
+            <p>
+                Para preguntas sobre estos Términos de Uso, contáctanos en <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> o a través de Telegram en <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+
+        <!-- 2. Política de Privacidad -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. Política de Privacidad</h2>
+            <h3>2.1 Recopilación de Información</h3>
+            <p>
+                Asistente de Logopeda <strong>no recopila datos personales</strong> de los usuarios. La Aplicación opera completamente sin conexión una vez instalada, y no se recopilan, almacenan ni transmiten datos de los usuarios (por ejemplo, dirección IP, información del dispositivo o análisis de uso).
+            </p>
+            <h3>2.2 Operación Sin Conexión</h3>
+            <p>
+                Todas las funciones, incluidos los ejercicios de terapia y el reconocimiento de voz, funcionan localmente en tu dispositivo. Ningún dato sale de tu dispositivo, eliminando los riesgos de privacidad relacionados con la red.
+            </p>
+            <h3>2.3 Permisos</h3>
+            <ul>
+                <li><strong>Micrófono</strong>: Usado localmente para grabar voz para ejercicios de terapia.</li>
+                <li><strong>Fotos y Medios</strong>: Permite agregar contenido personalizado a tarjetas flash, almacenado localmente.</li>
+                <li><strong>Reconocimiento de Voz</strong>: Analiza la pronunciación localmente en tiempo real.</li>
+            </ul>
+            <p>Los permisos se utilizan únicamente para funciones principales y nunca para marketing o intercambio de datos.</p>
+            <h3>2.4 Acceso de Terceros</h3>
+            <p>
+                Asistente de Logopeda no comparte datos con terceros, ya que no se recopilan datos. La Aplicación no utiliza SDK de terceros, análisis ni servicios publicitarios.
+            </p>
+            <h3>2.5 Privacidad de los Niños</h3>
+            <p>
+                Asistente de Logopeda está diseñado para padres y especialistas, no directamente para niños. No recopilamos conscientemente información personal de niños menores de 13 años. Si crees que un niño ha usado la Aplicación, contáctanos en <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> para abordar cualquier preocupación. En algunas jurisdicciones, los usuarios deben tener al menos 16 años o contar con el consentimiento de los padres.
+            </p>
+            <h3>2.6 Retención y Eliminación de Datos</h3>
+            <p>
+                Como no se recopilan datos, no hay retención de datos. El contenido proporcionado por el usuario (por ejemplo, tarjetas flash personalizadas) se almacena localmente y puede eliminarse al desinstalar la Aplicación.
+            </p>
+            <h3>2.7 Seguridad</h3>
+            <p>
+                Todo el contenido se almacena localmente en tu dispositivo con medidas de seguridad estándar a nivel de dispositivo. SpeeNeeds emplea salvaguardas para proteger la integridad de la Aplicación.
+            </p>
+            <h3>2.8 Derechos Específicos por Jurisdicción</h3>
+            <p>
+                Asistente de Logopeda cumple con las leyes de privacidad globales, incluyendo GDPR (UE) y CCPA/CPRA (California). Como no se recopilan datos personales, la mayoría de los derechos (por ejemplo, acceso, eliminación, portabilidad) no son aplicables. Sin embargo:
+            </p>
+            <ul>
+                <li><strong>GDPR</strong>: Puedes contactarnos para confirmar que no se retienen datos o presentar una queja ante tu autoridad supervisora local.</li>
+                <li><strong>CCPA/CPRA</strong>: Los residentes de California pueden confirmar que no se recopila ni comparte información personal. Contáctanos para ejercer tus derechos.</li>
+                <li><strong>CalOPPA</strong>: La Aplicación no responde a señales de “No Rastrear”, ya que no se realiza seguimiento.</li>
+            </ul>
+            <p>
+                Para términos adicionales, consulta el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Acuerdo de Licencia de Usuario Final Estándar de Apple (EULA)</a>.
+            </p>
+            <h3>2.9 Contáctanos</h3>
+            <p>
+                Para preguntas sobre esta Política de Privacidad, contáctanos en <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> o a través de Telegram en <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        © 2025 SpeeNeeds. Todos los derechos reservados.
+    </footer>
+</body>
+</html>

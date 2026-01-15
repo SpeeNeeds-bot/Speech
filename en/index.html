@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Terms of Use and Privacy Policy for SLP Assistant, a speech therapy application by SpeeNeeds.">
+    <meta name="keywords" content="SLP Assistant, speech therapy, terms of use, privacy policy, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="SLP Assistant Policies">
+    <title>Terms of Use and Privacy Policy – SLP Assistant</title>
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 4px 12px rgba(0,0,0,.06);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 12px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px 120px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 800;
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.1rem; }
+        .hero svg {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1100px;
+            margin: -60px auto 60px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 32px;
+            margin-bottom: 32px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.5rem;
+            color: var(--primary-200);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.3rem; }
+        .card h3 {
+            font-size: 1.2rem;
+            color: var(--dark-800);
+            margin: 1.5rem 0 1rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 16px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 12px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 6px;
+            font-size: 0.5rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #64748b;
+            padding: 40px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 8px 20px rgba(0,0,0,.08);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 60px 16px 100px; }
+            .hero h1 { font-size: 2rem; }
+            .container { padding: 0 16px; }
+            .card { padding: 24px; }
+            nav ul { flex-direction: column; align-items: center; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.3rem; }
+            .hero p { font-size: 1rem; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            positioniteral: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Policy sections">
+        <ul>
+            <li><a href="#terms">Terms of Use</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>Terms of Use and Privacy Policy</h1>
+        <p>Last updated: May 20, 2025</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. Terms of Use -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. Terms of Use</h2>
+            <h3>1.1 Overview & Scope</h3>
+            <p>
+                These Terms of Use govern your use of the <strong>SLP Assistant</strong> mobile application (the “Application”) offered by <strong>SpeeNeeds</strong> (the “Service Provider”). SLP Assistant is a subscription-based speech therapy application designed for parents of children with special needs or speech difficulties and for specialists in the field. By using the Application, you agree to these terms.
+            </p>
+            <h3>1.2 Subscriptions and Access</h3>
+            <p>
+                SLP Assistant is a subscription-based application. Subscribing to any plan (differing only by duration) grants full access to all content, including therapy exercises, flashcards, and session management tools. Subscriptions are managed through the Apple App Store and are subject to their terms.
+            </p>
+            <h3>1.3 User Conduct</h3>
+            <ul>
+                <li>Use the Application for lawful purposes only.</li>
+                <li>Do not attempt to reverse-engineer, modify, or distribute the Application.</li>
+                <li>Respect the intellectual property of SpeeNeeds and other users.</li>
+            </ul>
+            <h3>1.4 Intellectual Property</h3>
+            <p>
+                All content, including screens, designs, therapy exercises, session management methods, flashcards, and presentation styles, is the exclusive intellectual property of <strong>SpeeNeeds</strong>. This includes all text, graphics, audio, and software within the Application.
+            </p>
+            <p><strong>The following are strictly prohibited without written consent from SpeeNeeds:</strong></p>
+            <ul>
+                <li>Copying, reproducing, or redistributing any part of the Application’s content.</li>
+                <li>Using the Application’s concepts, features, or content in competing products.</li>
+                <li>Distributing or modifying content in any medium, including digital or physical formats.</li>
+            </ul>
+            <p>
+                User-generated content (e.g., custom flashcards) remains the property of the user but may not be used to create derivative works or competing products. Violations of these terms will result in legal action under applicable laws.
+            </p>
+            <h3>1.5 Termination</h3>
+            <p>
+                SpeeNeeds reserves the right to suspend or terminate access to the Application for users who violate these Terms of Use or engage in harmful behavior.
+            </p>
+            <h3>1.6 Changes to These Terms</h3>
+            <p>
+                SpeeNeeds may update these Terms of Use periodically. The latest version will be available on this page and/or in the Apple App Store listing. Continued use of the Application after updates constitutes acceptance of the new terms.
+            </p>
+            <h3>1.7 Contact Us</h3>
+            <p>
+                For questions about these Terms of Use, please contact us at <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> or via Telegram at <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+
+        <!-- 2. Privacy Policy -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. Privacy Policy</h2>
+            <h3>2.1 Information Collection</h3>
+            <p>
+                SLP Assistant <strong>does not collect any personal data</strong> from users. The Application operates entirely offline once installed, and no user data (e.g., IP address, device information, or usage analytics) is collected, stored, or transmitted.
+            </p>
+            <h3>2.2 Offline Operation</h3>
+            <p>
+                All features, including therapy exercises and speech recognition, function locally on your device. No data leaves your device, eliminating network-related privacy risks.
+            </p>
+            <h3>2.3 Permissions</h3>
+            <ul>
+                <li><strong>Microphone</strong>: Used locally to record voice for therapy exercises.</li>
+                <li><strong>Photos & Media</strong>: Allows adding custom content to flashcards, stored locally.</li>
+                <li><strong>Speech Recognition</strong>: Analyzes pronunciation locally in real-time.</li>
+            </ul>
+            <p>Permissions are used solely for core functionality and never for marketing or data sharing.</p>
+            <h3>2.4 Third-Party Access</h3>
+            <p>
+                SLP Assistant does not share any data with third parties, as no data is collected. The Application does not use third-party SDKs, analytics, or advertising services.
+            </p>
+            <h3>2.5 Children’s Privacy</h3>
+            <p>
+                SLP Assistant is designed for parents and specialists, not children directly. We do not knowingly collect personal information from children under 13. If you believe a child has used the Application, contact us at <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> to address any concerns. In some jurisdictions, users must be at least 16 or have parental consent.
+            </p>
+            <h3>2.6 Data Retention and Deletion</h3>
+            <p>
+                As no data is collected, there is no data retention. User-provided content (e.g., custom flashcards) is stored locally and can be deleted by uninstalling the Application.
+            </p>
+            <h3>2.7 Security</h3>
+            <p>
+                All content is stored locally on your device with standard device-level security measures. SpeeNeeds employs safeguards to protect the Application’s integrity.
+            </p>
+            <h3>2.8 Jurisdiction-Specific Rights</h3>
+            <p>
+                SLP Assistant complies with global privacy laws, including GDPR (EU) and CCPA/CPRA (California). As no personal data is collected, most rights (e.g., access, deletion, portability) are not applicable. However:
+            </p>
+            <ul>
+                <li><strong>GDPR</strong>: You may contact us to confirm no data is held or lodge a complaint with your local supervisory authority.</li>
+                <li><strong>CCPA/CPRA</strong>: California residents can confirm no personal information is collected or shared. Contact us to exercise rights.</li>
+                <li><strong>CalOPPA</strong>: The Application does not respond to “Do Not Track” signals, as no tracking occurs.</li>
+            </ul>
+            <p>
+                For additional terms, see the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard End User License Agreement (EULA)</a>.
+            </p>
+            <h3>2.9 Contact Us</h3>
+            <p>
+                For questions about this Privacy Policy, please contact us at <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> or via Telegram at <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        © 2025 SpeeNeeds. All rights reserved.
+    </footer>
+</body>
+</html>

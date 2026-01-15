@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="شروط الاستخدام وسياسة الخصوصية لتطبيق تواصُلي، تطبيق التواصل المعزز والبديل من SpeeNeeds.">
+    <meta name="keywords" content="تواصُلي, التواصل المعزز, شروط الاستخدام, سياسة الخصوصية, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="سياسات تواصُلي">
+    <title>شروط الاستخدام وسياسة الخصوصية – تواصُلي</title>
+
+    <!-- Google Fonts (Noto Sans Arabic) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8U0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 6px 16px rgba(0,0,0,.08);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Noto Sans Arabic', sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+            direction: rtl;
+            text-align: right;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 16px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 1rem;
+            padding: 10px 14px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px 140px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 700;
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.15rem; }
+        .hero svg {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1200px;
+            margin: -80px auto 80px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 40px;
+            margin-bottom: 40px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.75rem;
+            color: var(--primary-200);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.5rem; }
+        .card h3 {
+            font-size: 1.3rem;
+            color: var(--dark-800);
+            margin: 1.75rem 0 1.25rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 20px;
+        }
+        ul li {
+            position: relative;
+            padding-right: 32px;
+            margin-bottom: 16px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            right: 0;
+            top: 8px;
+            font-size: 0.55rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.95rem;
+            color: #64748b;
+            padding: 48px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 10px 24px rgba(0,0,0,.1);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 80px 16px 120px; }
+            .hero h1 { font-size: 2.2rem; }
+            .container { padding: 0 16px; margin: -60px auto 60px; }
+            .card { padding: 32px; }
+            nav ul { flex-direction: column; align-items: center; gap: 12px; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.5rem; }
+            .hero p { font-size: 1rem; }
+            .card { padding: 24px; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="أقسام السياسة">
+        <ul>
+            <li><a href="#terms">شروط الاستخدام</a></li>
+            <li><a href="#privacy">سياسة الخصوصية</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>شروط الاستخدام وسياسة الخصوصية</h1>
+        <p>آخر تحديث: 20 مايو 2025</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. شروط الاستخدام -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. شروط الاستخدام</h2>
+            <h3>1.1 نظرة عامة ونطاق التطبيق</h3>
+            <p>
+                تُنظم شروط الاستخدام هذه استخدام تطبيق <strong>تواصُلي</strong> (التطبيق) المقدم من <strong>SpeeNeeds</strong> (مزود الخدمة). تطبيق تواصُلي هو تطبيق تواصل معزز وبديل (AAC) مصمم للأفراد الذين يعانون من تحديات في النطق أو التواصل ومقدمي الرعاية أو المتخصصين. باستخدام التطبيق، فإنك تقر وتوافق على الالتزام بهذه الشروط.
+            </p>
+            <h3>1.2 الاشتراكات والوصول</h3>
+            <p>
+                تطبيق تواصُلي مجاني خلال فترة تجريبية. بعد انتهاء الفترة التجريبية، يصبح التطبيق مغلقًا بالكامل، ويتطلب اشتراكًا لفتح جميع ميزات التطبيق. تُدار الاشتراكات عبر متجر تطبيقات Apple وتخضع لشروطه. أي خطة اشتراك تمنح وصولًا كاملًا للتطبيق بأكمله دون قيود على ميزات محددة.
+            </p>
+            <h3>1.3 سلوك المستخدم</h3>
+            <p>أنت توافق على استخدام التطبيق بمسؤولية ووفقًا للقوانين المعمول بها. تشمل الأنشطة المحظورة:</p>
+            <ul>
+                <li>استخدام التطبيق لأي غرض غير قانوني أو غير مصرح به.</li>
+                <li>محاولة إجراء هندسة عكسية أو تعديل أو توزيع التطبيق أو محتواه.</li>
+                <li>التدخل في وظائف التطبيق أو ميزات الأمان.</li>
+                <li>الانخراط في أي نشاط يضر بـ SpeeNeeds أو مستخدميه أو أطراف ثالثة.</li>
+            </ul>
+            <h3>1.4 الملكية الفكرية</h3>
+            <p>
+                جميع المحتويات والميزات داخل التطبيق، بما في ذلك الشاشات، والتصاميم، ولوحات التواصل، والرموز، والنصوص، والرسومات، والصوت، والبرمجيات، هي ملكية فكرية حصرية لـ <strong>SpeeNeeds</strong> ومحمية بموجب قوانين الملكية الفكرية المعمول بها. الميزات الفريدة لتطبيق تواصُلي هي ملكية خاصة، وأي تقليد أو محاكاة أو تكييف لهذه الميزات من قبل الآخرين يعتبر انتهاكًا لحقوق SpeeNeeds.
+            </p>
+            <p><strong>يُمنع منعًا باتًا بدون موافقة كتابية مسبقة من SpeeNeeds:</strong></p>
+            <ul>
+                <li>نسخ أو إعادة إنتاج أو إعادة توزيع أي جزء من محتوى التطبيق.</li>
+                <li>استخدام الميزات الفريدة أو المفاهيم أو المحتوى لتطوير منتجات أو خدمات منافسة.</li>
+                <li>توزيع أو تعديل محتوى التطبيق في أي وسيط، بما في ذلك الصيغ الرقمية أو المادية.</li>
+            </ul>
+            <p>
+                المحتوى الذي ينشئه المستخدم، مثل الرموز المخصصة أو لوحات التواصل، يظل ملكًا لك، لكن لا يجوز استخدامه لإنشاء أعمال مشتقة أو منتجات منافسة. تحتفظ SpeeNeeds بالحق في اتخاذ إجراءات قانونية لأي انتهاكات لهذه الشروط.
+            </p>
+            <h3>1.5 الإنهاء</h3>
+            <p>
+                تحتفظ SpeeNeeds بالحق في تعليق أو إنهاء وصولك إلى التطبيق وفقًا لتقديرها الخاص إذا انتهكت شروط الاستخدام هذه، أو انخرطت في سلوك ضار، أو أسأت استخدام التطبيق.
+            </p>
+            <h3>1.6 حدود المسؤولية</h3>
+            <p>
+                يُقدم التطبيق "كما هو" دون أي ضمانات، صريحة أو ضمنية. لا تتحمل SpeeNeeds المسؤولية عن أي أضرار مباشرة أو غير مباشرة أو عرضية أو تبعية تنشأ عن استخدامك للتطبيق، بما في ذلك على سبيل المثال لا الحصر فقدان البيانات أو الأرباح أو الوظائف.
+            </p>
+            <h3>1.7 تسوية النزاعات</h3>
+            <p>
+                تخضع أي نزاعات تنشأ عن استخدامك للتطبيق لقوانين الاختصاص القضائي الذي تأسست فيه SpeeNeeds. أنت توافق على تسوية النزاعات من خلال التفاوض بحسن نية، أو إذا لزم الأمر، التحكيم الملزم.
+            </p>
+            <h3>1.8 التعديلات على هذه الشروط</h3>
+            <p>
+                يجوز لـ SpeeNeeds تحديث شروط الاستخدام هذه بشكل دوري. ستكون النسخة الأحدث متاحة على هذه الصفحة و/أو في قائمة متجر تطبيقات Apple. استمرار استخدام التطبيق بعد التحديثات يشكل قبولًا للشروط المعدلة.
+            </p>
+            <h3>1.9 تواصلوا معنا</h3>
+            <p>
+                للأسئلة أو المخاوف بشأن شروط الاستخدام هذه، يرجى التواصل معنا عبر <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> أو عبر Telegram على <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+
+        <!-- 2. سياسة الخصوصية -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. سياسة الخصوصية</h2>
+            <h3>2.1 جمع المعلومات</h3>
+            <p>
+                <strong>تطبيق تواصُلي لا يجمع أي بيانات على الإطلاق</strong> من جهازك. تظل جميع بيانات المستخدم، بما في ذلك مدخلات التواصل والمحتوى المخصص، على جهازك ولا يتم نقلها أو مشاركتها بأي شكل.
+            </p>
+            <h3>2.2 التشغيل دون اتصال</h3>
+            <p>
+                يعمل التطبيق بالكامل دون اتصال بالإنترنت بعد التثبيت. تتم معالجة جميع الوظائف، بما في ذلك إنشاء الرموز وإدارة لوحات التواصل، محليًا على جهازك، مما يضمن عدم مغادرة أي بيانات لجهازك.
+            </p>
+            <h3>2.3 الأذونات والغرض</h3>
+            <p>يطلب التطبيق الأذونات التالية، وجميعها تُعالج محليًا:</p>
+            <ul>
+                <li><strong>الميكروفون</strong>: يُستخدم لإدخال الصوت لدعم ميزات التواصل.</li>
+                <li><strong>الصور والوسائط</strong>: يسمح بإضافة صور أو رموز مخصصة للوحات التواصل، تُخزن محليًا.</li>
+            </ul>
+            <p>تُستخدم هذه الأذونات حصريًا للوظائف الأساسية ولا تُستخدم أبدًا للتسويق أو التحليلات أو مشاركة البيانات.</p>
+            <h3>2.4 وصول الأطراف الثالثة</h3>
+            <p>
+                بما أن التطبيق لا يجمع أي بيانات، لا يتم مشاركة أي بيانات مع أطراف ثالثة. لا يدمج التطبيق أدوات تطوير أو تحليلات أو خدمات إعلانية تابعة لأطراف ثالثة.
+            </p>
+            <h3>2.5 خصوصية الأطفال</h3>
+            <p>
+                صُمم تطبيق تواصُلي للأفراد الذين يعانون من تحديات التواصل، ومقدمي الرعاية، والمتخصصين.
+            </p>
+            <h3>2.6 الاحتفاظ بالبيانات وحذفها</h3>
+            <p>
+                نظرًا لعدم جمع أي بيانات، لا يوجد احتفاظ بالبيانات. يتم تخزين المحتوى الذي ينشئه المستخدم (مثل الرموز المخصصة أو لوحات التواصل) محليًا على جهازك ويمكن حذفه بإلغاء تثبيت التطبيق.
+            </p>
+            <h3>2.7 الأمان</h3>
+            <p>
+                تُعالج جميع البيانات وتُخزن محليًا على جهازك، مستفيدة من تدابير الأمان القياسية على مستوى الجهاز. تطبق SpeeNeeds ضمانات لحماية سلامة التطبيق ومنع الوصول غير المصرح به إلى محتواه.
+            </p>
+            <h3>2.8 الحقوق الخاصة بالاختصاص القضائي</h3>
+            <p>
+                يتوافق تطبيق تواصُلي مع قوانين الخصوصية العالمية، بما في ذلك اللائحة العامة لحماية البيانات (GDPR) في الاتحاد الأوروبي وCCPA/CPRA في كاليفورنيا. نظرًا لعدم جمع أي بيانات، فإن معظم حقوق الخصوصية (مثل الوصول، الحذف، إمكانية النقل) غير قابلة للتطبيق. ومع ذلك:
+            </p>
+            <ul>
+                <li><strong>GDPR</strong>: يمكنك التواصل معنا للتأكد من عدم الاحتفاظ بأي بيانات أو تقديم شكوى إلى السلطة الإشرافية المحلية الخاصة بك.</li>
+                <li><strong>CCPA/CPRA</strong>: يمكن لسكان كاليفورنيا التأكد من عدم جمع أو مشاركة أي معلومات. تواصل معنا لممارسة حقوقك.</li>
+                <li><strong>CalOPPA</strong>: لا يستجيب التطبيق لإشارات "عدم التتبع"، حيث لا يتم إجراء تتبع.</li>
+            </ul>
+            <p>
+                للحصول على شروط إضافية، راجع <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">اتفاقية ترخيص المستخدم النهائي القياسية من Apple (EULA)</a>.
+            </p>
+            <h3>2.9 تحديثات السياسة</h3>
+            <p>
+                يجوز لـ SpeeNeeds تحديث سياسة الخصوصية هذه بشكل دوري. ستكون النسخة الأحدث متاحة على هذه الصفحة و/أو في قائمة متجر تطبيقات Apple. استمرار استخدام التطبيق بعد التحديثات يشكل قبولًا للسياسة المعدلة.
+            </p>
+            <h3>2.10 إمكانية الوصول</h3>
+            <p>
+                صُمم تطبيق تواصُلي مع مراعاة إمكانية الوصول، مع دعم ميزات مثل إدخال الصوت وواجهات قابلة للتخصيص لتلبية احتياجات المستخدمين المتنوعة. إذا كانت لديك تعليقات حول تحسين إمكانية الوصول، يرجى التواصل معنا.
+            </p>
+            <h3>2.11 تواصلوا معنا</h3>
+            <p>
+                للأسئلة أو المخاوف بشأن سياسة الخصوصية هذه، يرجى التواصل معنا عبر <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> أو عبر Telegram على <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        © 2025 SpeeNeeds. جميع الحقوق محفوظة.
+    </footer>
+</body>
+</html>

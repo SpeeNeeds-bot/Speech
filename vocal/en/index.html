@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Terms of Use and Privacy Policy for the Vocalello AAC app, an augmentative and alternative communication application by SpeeNeeds.">
+    <meta name="keywords" content="Vocalello AAC, augmentative communication, terms of use, privacy policy, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="Vocalello AAC Policies">
+    <title>Terms of Use and Privacy Policy – Vocalello AAC</title>
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 6px 16px rgba(0,0,0,.08);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 16px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 1rem;
+            padding: 10px 14px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px 140px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 800;
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.15rem; }
+        .hero svg {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1200px;
+            margin: -80px auto 80px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 40px;
+            margin-bottom: 40px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.75rem;
+            color: var(--primary-200);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.5rem; }
+        .card h3 {
+            font-size: 1.3rem;
+            color: var(--dark-800);
+            margin: 1.75rem 0 1.25rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 20px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 32px;
+            margin-bottom: 16px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 8px;
+            font-size: 0.55rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.95rem;
+            color: #64748b;
+            padding: 48px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 10px 24px rgba(0,0,0,.1);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 80px 16px 120px; }
+            .hero h1 { font-size: 2.2rem; }
+            .container { padding: 0 16px; margin: -60px auto 60px; }
+            .card { padding: 32px; }
+            nav ul { flex-direction: column; align-items: center; gap: 12px; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.5rem; }
+            .hero p { font-size: 1rem; }
+            .card { padding: 24px; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Policy Sections">
+        <ul>
+            <li><a href="#terms">Terms of Use</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>Terms of Use and Privacy Policy</h1>
+        <p>Last Updated: May 20, 2025</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. Terms of Use -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. Terms of Use</h2>
+            <h3>1.1 Overview and Scope</h3>
+            <p>
+                These Terms of Use govern your use of the <strong>Vocalello AAC</strong> mobile application (the “App”) provided by <strong>SpeeNeeds</strong> (the “Service Provider”). Vocalello AAC is an augmentative and alternative communication (AAC) application designed for individuals with speech or communication challenges and their caregivers or specialists. By accessing or using the App, you acknowledge and agree to be bound by these terms.
+            </p>
+            <h3>1.2 Subscriptions and Access</h3>
+            <p>
+                Vocalello AAC is free to use during a trial period. After the trial period, the App is fully locked, and a subscription is required to unlock all features. Subscriptions are managed through the Apple App Store and are subject to their terms and conditions. Any subscription plan grants full access to the entire App without restrictions on specific features.
+            </p>
+            <h3>1.3 User Conduct</h3>
+            <p>You agree to use the App responsibly and in compliance with applicable laws. Prohibited activities include:</p>
+            <ul>
+                <li>Using the App for any unlawful or unauthorized purpose.</li>
+                <li>Attempting to reverse-engineer, modify, or distribute the App or its content.</li>
+                <li>Interfering with the App’s functionality or security features.</li>
+                <li>Engaging in any activity that harms SpeeNeeds, its users, or third parties.</li>
+            </ul>
+            <h3>1.4 Intellectual Property</h3>
+            <p>
+                All content and features within the App, including but not limited to screens, designs, communication boards, symbols, text, graphics, audio, and software, are the exclusive intellectual property of <strong>SpeeNeeds</strong> and are protected by applicable intellectual property laws. The unique features of Vocalello AAC are proprietary, and any imitation, replication, or adaptation of these features by others constitutes a violation of SpeeNeeds’ rights.
+            </p>
+            <p><strong>Without prior written consent from SpeeNeeds, you may not:</strong></p>
+            <ul>
+                <li>Copy, reproduce, or redistribute any portion of the App’s content.</li>
+                <li>Use the App’s unique features, concepts, or content to develop competing products or services.</li>
+                <li>Distribute or modify the App’s content in any medium, including digital or physical formats.</li>
+            </ul>
+            <p>
+                User-generated content, such as custom symbols or communication boards, remains your property but must not be used to create derivative works or competing products. SpeeNeeds reserves the right to pursue legal action for any violations of these terms.
+            </p>
+            <h3>1.5 Termination</h3>
+            <p>
+                SpeeNeeds reserves the right to suspend or terminate your access to the App at its sole discretion if you violate these Terms of Use, engage in harmful conduct, or misuse the App.
+            </p>
+            <h3>1.6 Limitation of Liability</h3>
+            <p>
+                The App is provided “as is” without warranties of any kind, express or implied. SpeeNeeds is not liable for any direct, indirect, incidental, or consequential damages arising from your use of the App, including but not limited to loss of data, profits, or functionality.
+            </p>
+            <h3>1.7 Dispute Resolution</h3>
+            <p>
+                Any disputes arising from your use of the App will be governed by the laws of the jurisdiction where SpeeNeeds is incorporated. You agree to resolve disputes through good-faith negotiation or, if necessary, binding arbitration.
+            </p>
+            <h3>1.8 Modifications to These Terms</h3>
+            <p>
+                SpeeNeeds may update these Terms of Use periodically. The latest version will be available on this page and/or in the Apple App Store listing. Continued use of the App after updates constitutes acceptance of the revised terms.
+            </p>
+            <h3>1.9 Contact Us</h3>
+            <p>
+                For questions or concerns regarding these Terms of Use, please contact us at <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> or via Telegram at <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+
+        <!-- 2. Privacy Policy -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. Privacy Policy</h2>
+            <h3>2.1 Information Collection</h3>
+            <p>
+                <strong>Vocalello AAC does not collect any data whatsoever</strong> from your device. All user data, including communication inputs and custom content, remains on your device and is neither transmitted nor shared in any form.
+            </p>
+            <h3>2.2 Offline Operation</h3>
+            <p>
+                The App operates entirely offline after installation. All functionalities, including symbol creation and communication board management, are processed locally on your device, ensuring no data leaves your device.
+            </p>
+            <h3>2.3 Permissions and Purpose</h3>
+            <p>The App requests the following permissions, all processed locally:</p>
+            <ul>
+                <li><strong>Microphone</strong>: Used for voice input to support communication features.</li>
+                <li><strong>Photos & Media</strong>: Allows adding custom images or symbols to communication boards, stored locally.</li>
+            </ul>
+            <p>These permissions are used solely for core functionalities and are never used for marketing, analytics, or data sharing.</p>
+            <h3>2.4 Third-Party Access</h3>
+            <p>
+                Since no data is collected, no data is shared with third parties. The App does not integrate third-party SDKs, analytics tools, or advertising services.
+            </p>
+            <h3>2.5 Children’s Privacy</h3>
+            <p>
+                Vocalello AAC is designed for individuals with communication challenges, their caregivers, and specialists, and is not targeted directly at children. We do not knowingly collect any information from children under 13 years of age. If you believe a child has used the App, please contact us at <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> to address any concerns. In some jurisdictions, users must be at least 16 years old or have parental consent to use the App.
+            </p>
+            <h3>2.6 Data Retention and Deletion</h3>
+            <p>
+                As no data is collected, there is no data retention. User-generated content (e.g., custom symbols or boards) is stored locally on your device and can be deleted by uninstalling the App.
+            </p>
+            <h3>2.7 Security</h3>
+            <p>
+                All data is processed and stored locally on your device, leveraging standard device-level security measures. SpeeNeeds implements safeguards to protect the App’s integrity and prevent unauthorized access to its content.
+            </p>
+            <h3>2.8 Jurisdiction-Specific Rights</h3>
+            <p>
+                Vocalello AAC complies with global privacy laws, including the General Data Protection Regulation (GDPR) in the EU and the California Consumer Privacy Act (CCPA/CPRA). Since no data is collected, most privacy rights (e.g., access, deletion, portability) are not applicable. However:
+            </p>
+            <ul>
+                <li><strong>GDPR</strong>: You may contact us to confirm that no data is retained or to file a complaint with your local supervisory authority.</li>
+                <li><strong>CCPA/CPRA</strong>: California residents may confirm that no information is collected or shared. Contact us to exercise your rights.</li>
+                <li><strong>CalOPPA</strong>: The App does not respond to “Do Not Track” signals, as no tracking occurs.</li>
+            </ul>
+            <p>
+                For additional terms, please review the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard End User License Agreement (EULA)</a>.
+            </p>
+            <h3>2.9 Policy Updates</h3>
+            <p>
+                SpeeNeeds may update this Privacy Policy periodically. The latest version will be available on this page and/or in the Apple App Store listing. Continued use of the App after updates constitutes acceptance of the revised policy.
+            </p>
+            <h3>2.10 Accessibility</h3>
+            <p>
+                Vocalello AAC is designed with accessibility in mind, supporting features like voice input and customizable interfaces to accommodate users with diverse needs. If you have feedback on improving accessibility, please contact us.
+            </p>
+            <h3>2.11 Contact Us</h3>
+            <p>
+                For questions or concerns regarding this Privacy Policy, please contact us at <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> or via Telegram at <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        © 2025 SpeeNeeds. All rights reserved.
+    </footer>
+</body>
+</html>

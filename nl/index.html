@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gebruiksvoorwaarden en Privacybeleid voor de Logopedie Assistent app, een spraaktherapie-applicatie van SpeeNeeds.">
+    <meta name="keywords" content="Logopedie Assistent, spraaktherapie, gebruiksvoorwaarden, privacybeleid, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="Logopedie Assistent Beleid">
+    <title>Gebruiksvoorwaarden en Privacybeleid – Logopedie Assistent</title>
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 4px 12px rgba(0,0,0,.06);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 12px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px 120px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 800;
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.1rem; }
+        .hero svg {
+            position: absolute;
+            bottom: Dott-1px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1100px;
+            margin: -60px auto 60px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 32px;
+            margin-bottom: 32px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.5rem;
+            color: var(--primary-200);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.3rem; }
+        .card h3 {
+            font-size: 1.2rem;
+            color: var(--dark-800);
+            margin: 1.5rem 0 1rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 16px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 12px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 6px;
+            font-size: 0.5rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #64748b;
+            padding: 40px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 8px 20px rgba(0,0,0,.08);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 60px 16px 100px; }
+            .hero h1 { font-size: 2rem; }
+            .container { padding: 0 16px; }
+            .card { padding: 24px; }
+            nav ul { flex-direction: column; align-items: center; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.3rem; }
+            .hero p { font-size: 1rem; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Beleidssecties">
+        <ul>
+            <li><a href="#terms">Gebruiksvoorwaarden</a></li>
+            <li><a href="#privacy">Privacybeleid</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>Gebruiksvoorwaarden en Privacybeleid</h1>
+        <p>Laatst bijgewerkt: 20 mei 2025</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. Gebruiksvoorwaarden -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. Gebruiksvoorwaarden</h2>
+            <h3>1.1 Overzicht en Toepassingsbereik</h3>
+            <p>
+                Deze Gebruiksvoorwaarden regelen het gebruik van de <strong>Logopedie Assistent</strong> mobiele applicatie (de “App”) aangeboden door <strong>SpeeNeeds</strong> (de “Dienstverlener”). Logopedie Assistent is een op abonnementen gebaseerde spraaktherapie-applicatie ontworpen voor ouders van kinderen met speciale behoeften of spraakmoeilijkheden en voor specialisten in het veld. Door de App te gebruiken, ga je akkoord met deze voorwaarden.
+            </p>
+            <h3>1.2 Abonnementen en Toegang</h3>
+            <p>
+                Logopedie Assistent is een op abonnementen gebaseerde applicatie. Het afsluiten van een abonnement (dat alleen verschilt in duur) geeft volledige toegang tot alle inhoud, inclusief therapieoefeningen, flashcards en tools voor sessiebeheer. Abonnementen worden beheerd via de Apple App Store en zijn onderworpen aan hun voorwaarden.
+            </p>
+            <h3>1.3 Gebruikersgedrag</h3>
+            <ul>
+                <li>Gebruik de App uitsluitend voor wettelijke doeleinden.</li>
+                <li>Probeer de App niet te reverse-engineeren, aan te passen of te distribueren.</li>
+                <li>Respecteer de intellectuele eigendom van SpeeNeeds en andere gebruikers.</li>
+            </ul>
+            <h3>1.4 Intellectuele Eigendom</h3>
+            <p>
+                Alle inhoud, inclusief schermen, ontwerpen, therapieoefeningen, methoden voor sessiebeheer, flashcards en presentatiestijlen, is exclusief intellectueel eigendom van <strong>SpeeNeeds</strong>. Dit omvat alle tekst, afbeeldingen, audio en software binnen de App.
+            </p>
+            <p><strong>Het volgende is strikt verboden zonder schriftelijke toestemming van SpeeNeeds:</strong></p>
+            <ul>
+                <li>Het kopiëren, reproduceren of herdistribueren van enig deel van de inhoud van de App.</li>
+                <li>Het gebruiken van concepten, functies of inhoud van de App in concurrerende producten.</li>
+                <li>Het distribueren of aanpassen van inhoud in enig medium, inclusief digitale of fysieke formaten.</li>
+            </ul>
+            <p>
+                Door gebruikers gegenereerde inhoud (bijv. aangepaste flashcards) blijft eigendom van de gebruiker, maar mag niet worden gebruikt om afgeleide werken of concurrerende producten te maken. Overtredingen van deze voorwaarden zullen leiden tot juridische stappen onder de toepasselijke wetten.
+            </p>
+            <h3>1.5 Beëindiging</h3>
+            <p>
+                SpeeNeeds behoudt zich het recht voor om de toegang tot de App te schorsen of te beëindigen voor gebruikers die deze Gebruiksvoorwaarden schenden of schadelijk gedrag vertonen.
+            </p>
+            <h3>1.6 Wijzigingen in Deze Voorwaarden</h3>
+            <p>
+                SpeeNeeds kan deze Gebruiksvoorwaarden periodiek bijwerken. De nieuwste versie is beschikbaar op deze pagina en/of in de Apple App Store-vermelding. Voortgezet gebruik van de App na updates houdt acceptatie van de nieuwe voorwaarden in.
+            </p>
+            <h3>1.7 Contact</h3>
+            <p>
+                Voor vragen over deze Gebruiksvoorwaarden kun je contact met ons opnemen via <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> of via Telegram op <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+
+        <!-- 2. Privacybeleid -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. Privacybeleid</h2>
+            <h3>2.1 Gegevensverzameling</h3>
+            <p>
+                Logopedie Assistent <strong>verzamelt geen persoonlijke gegevens</strong> van gebruikers. De App werkt volledig offline na installatie, en er worden geen gebruikersgegevens (bijv. IP-adres, apparaatgegevens of gebruiksanalyses) verzameld, opgeslagen of verzonden.
+            </p>
+            <h3>2.2 Offline Werking</h3>
+            <p>
+                Alle functies, inclusief therapieoefeningen en spraakherkenning, werken lokaal op je apparaat. Er verlaten geen gegevens je apparaat, waardoor privacyrisico’s gerelateerd aan netwerken worden geëlimineerd.
+            </p>
+            <h3>2.3 Toestemmingen</h3>
+            <ul>
+                <li><strong>Microfoon</strong>: Wordt lokaal gebruikt om spraak op te nemen voor therapieoefeningen.</li>
+                <li><strong>Foto’s & Media</strong>: Maakt het toevoegen van aangepaste inhoud aan flashcards mogelijk, lokaal opgeslagen.</li>
+                <li><strong>Spraakherkenning</strong>: Analyseert uitspraak lokaal in real-time.</li>
+            </ul>
+            <p>Toestemmingen worden uitsluitend gebruikt voor kernfunctionaliteiten en nooit voor marketing of gegevensdeling.</p>
+            <h3>2.4 Toegang door Derden</h3>
+            <p>
+                Logopedie Assistent deelt geen gegevens met derden, omdat er geen gegevens worden verzameld. De App gebruikt geen SDK’s van derden, analyses of advertentiediensten.
+            </p>
+            <h3>2.5 Privacy van Kinderen</h3>
+            <p>
+                Logopedie Assistent is ontworpen voor ouders en specialisten, niet direct voor kinderen. We verzamelen niet bewust persoonlijke informatie van kinderen jonger dan 13 jaar. Als je denkt dat een kind de App heeft gebruikt, neem dan contact met ons op via <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> om eventuele zorgen aan te pakken. In sommige rechtsgebieden moeten gebruikers minimaal 16 jaar oud zijn of ouderlijke toestemming hebben.
+            </p>
+            <h3>2.6 Gegevensbewaring en Verwijdering</h3>
+            <p>
+                Omdat er geen gegevens worden verzameld, is er geen gegevensbewaring. Door gebruikers geleverde inhoud (bijv. aangepaste flashcards) wordt lokaal opgeslagen en kan worden verwijderd door de App te deïnstalleren.
+            </p>
+            <h3>2.7 Beveiliging</h3>
+            <p>
+                Alle inhoud wordt lokaal op je apparaat opgeslagen met standaard beveiligingsmaatregelen op apparaatniveau. SpeeNeeds neemt maatregelen om de integriteit van de App te beschermen.
+            </p>
+            <h3>2.8 Jurisdictie-specifieke Rechten</h3>
+            <p>
+                Logopedie Assistent voldoet aan wereldwijde privacywetten, inclusief GDPR (EU) en CCPA/CPRA (Californië). Omdat er geen persoonlijke gegevens worden verzameld, zijn de meeste rechten (bijv. toegang, verwijdering, overdraagbaarheid) niet van toepassing. Echter:
+            </p>
+            <ul>
+                <li><strong>GDPR</strong>: Je kunt contact met ons opnemen om te bevestigen dat er geen gegevens worden bewaard of een klacht indienen bij je lokale toezichthoudende autoriteit.</li>
+                <li><strong>CCPA/CPRA</strong>: Inwoners van Californië kunnen bevestigen dat er geen persoonlijke informatie wordt verzameld of gedeeld. Neem contact met ons op om je rechten uit te oefenen.</li>
+                <li><strong>CalOPPA</strong>: De App reageert niet op “Do Not Track”-signalen, omdat er geen tracking plaatsvindt.</li>
+            </ul>
+            <p>
+                Voor aanvullende voorwaarden, zie de <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Standaard Eindgebruikerslicentieovereenkomst van Apple (EULA)</a>.
+            </p>
+            <h3>2.9 Contact</h3>
+            <p>
+                Voor vragen over dit Privacybeleid kun je contact met ons opnemen via <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> of via Telegram op <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        © 2025 SpeeNeeds. Alle rechten voorbehouden.
+    </footer>
+</body>
+</html>

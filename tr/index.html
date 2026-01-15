@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dil ve Konuşma Asistanı uygulaması için Kullanım Şartları ve Gizlilik Politikası, SpeeNeeds tarafından sunulan bir konuşma terapisi uygulaması.">
+    <meta name="keywords" content="Dil ve Konuşma Asistanı, konuşma terapisi, kullanım şartları, gizlilik politikası, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="Dil ve Konuşma Asistanı Politikaları">
+    <title>Kullanım Şartları ve Gizlilik Politikası – Dil ve Konuşma Asistanı</title>
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 4px 12px rgba(0,0,0,.06);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 12px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px 120px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 800;
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.1rem; }
+        .hero svg {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1100px;
+            margin: -60px auto 60px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 32px;
+            margin-bottom: 32px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.5rem;
+            color: var(--primary-200);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.3rem; }
+        .card h3 {
+            font-size: 1.2rem;
+            color: var(--dark-800);
+            margin: 1.5rem 0 1rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 16px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 12px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 6px;
+            font-size: 0.5rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #64748b;
+            padding: 40px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 8px 20px rgba(0,0,0,.08);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 60px 16px 100px; }
+            .hero h1 { font-size: 2rem; }
+            .container { padding: 0 16px; }
+            .card { padding: 24px; }
+            nav ul { flex-direction: column; align-items: center; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.3rem; }
+            .hero p { font-size: 1rem; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Politika Bölümleri">
+        <ul>
+            <li><a href="#terms">Kullanım Şartları</a></li>
+            <li><a href="#privacy">Gizlilik Politikası</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>Kullanım Şartları ve Gizlilik Politikası</h1>
+        <p>Son Güncelleme: 20 Mayıs 2025</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. Kullanım Şartları -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. Kullanım Şartları</h2>
+            <h3>1.1 Genel Bakış ve Kapsam</h3>
+            <p>
+                Bu Kullanım Şartları, <strong>SpeeNeeds</strong> (Hizmet Sağlayıcı) tarafından sunulan <strong>Dil ve Konuşma Asistanı</strong> mobil uygulamasının (Uygulama) kullanımını düzenler. Dil ve Konuşma Asistanı, özel ihtiyaçları olan veya konuşma zorlukları çeken çocukların ebeveynleri ve bu alanda uzmanlar için tasarlanmış abonelik tabanlı bir konuşma terapisi uygulamasıdır. Uygulamayı kullanarak bu şartları kabul etmiş olursunuz.
+            </p>
+            <h3>1.2 Abonelikler ve Erişim</h3>
+            <p>
+                Dil ve Konuşma Asistanı abonelik tabanlı bir uygulamadır. Herhangi bir plana (yalnızca süre bakımından farklılık gösteren) abone olmak, terapi egzersizleri, flash kartlar ve oturum yönetimi araçları dahil tüm içeriğe tam erişim sağlar. Abonelikler Apple App Store üzerinden yönetilir ve onun şartlarına tabidir.
+            </p>
+            <h3>1.3 Kullanıcı Davranışı</h3>
+            <ul>
+                <li>Uygulamayı yalnızca yasal amaçlarla kullanın.</li>
+                <li>Uygulamayı tersine mühendislik yapmaya, değiştirmeye veya dağıtmaya çalışmayın.</li>
+                <li>SpeeNeeds ve diğer kullanıcıların fikri mülkiyetine saygı gösterin.</li>
+            </ul>
+            <h3>1.4 Fikri Mülkiyet</h3>
+            <p>
+                Ekranlar, tasarımlar, terapi egzersizleri, oturum yönetimi yöntemleri, flash kartlar ve sunum stilleri dahil tüm içerikler, <strong>SpeeNeeds</strong>’in özel fikri mülkiyetidir. Bu, Uygulama içindeki tüm metinleri, grafikleri, sesleri ve yazılımları kapsar.
+            </p>
+            <p><strong>SpeeNeeds’ten yazılı izin alınmadan aşağıdakiler kesinlikle yasaktır:</strong></p>
+            <ul>
+                <li>Uygulama içeriğinin herhangi bir kısmını kopyalamak, çoğaltmak veya yeniden dağıtmak.</li>
+                <li>Uygulamanın konseptlerini, özelliklerini veya içeriğini rakip ürünlerde kullanmak.</li>
+                <li>İçeriği dijital veya fiziksel formatlarda dağıtmak veya değiştirmek.</li>
+            </ul>
+            <p>
+                Kullanıcı tarafından oluşturulan içerikler (örneğin, özel flash kartlar) kullanıcının mülkiyetinde kalır, ancak türev çalışmalar veya rakip ürünler oluşturmak için kullanılamaz. Bu şartların ihlali, ilgili yasalara göre yasal işlemle sonuçlanacaktır.
+            </p>
+            <h3>1.5 Fesih</h3>
+            <p>
+                SpeeNeeds, bu Kullanım Şartlarını ihlal eden veya zararlı davranışlarda bulunan kullanıcıların Uygulamaya erişimini askıya alma veya sonlandırma hakkını saklı tutar.
+            </p>
+            <h3>1.6 Bu Şartlarda Değişiklik</h3>
+            <p>
+                SpeeNeeds, bu Kullanım Şartlarını periyodik olarak güncelleyebilir. En son sürüm bu sayfada ve/veya Apple App Store listelemesinde mevcut olacaktır. Güncellemelerden sonra Uygulamayı kullanmaya devam etmeniz, yeni şartları kabul ettiğiniz anlamına gelir.
+            </p>
+            <h3>1.7 Bize Ulaşın</h3>
+            <p>
+                Bu Kullanım Şartları hakkında sorularınız için lütfen bizimle <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> adresinden veya Telegram üzerinden <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a> adresinden iletişime geçin.
+            </p>
+        </section>
+
+        <!-- 2. Gizlilik Politikası -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. Gizlilik Politikası</h2>
+            <h3>2.1 Bilgi Toplama</h3>
+            <p>
+                Dil ve Konuşma Asistanı, kullanıcılardan <strong>hiçbir kişisel veri toplamaz</strong>. Uygulama, kurulduktan sonra tamamen çevrimdışı çalışır ve kullanıcı verileri (örneğin, IP adresi, cihaz bilgileri veya kullanım analizleri) toplanmaz, saklanmaz veya iletilmez.
+            </p>
+            <h3>2.2 Çevrimdışı Çalışma</h3>
+            <p>
+                Terapi egzersizleri ve konuşma tanıma dahil tüm özellikler, cihazınızda yerel olarak çalışır. Hiçbir veri cihazınızdan çıkmaz, böylece ağ ile ilgili gizlilik riskleri ortadan kalkar.
+            </p>
+            <h3>2.3 İzinler</h3>
+            <ul>
+                <li><strong>Mikrofon</strong>: Terapi egzersizleri için ses kaydı yapmak için yerel olarak kullanılır.</li>
+                <li><strong>Fotoğraflar ve Medya</strong>: Flash kartlara özel içerik eklemeyi sağlar, yerel olarak saklanır.</li>
+                <li><strong>Konuşma Tanıma</strong>: Telaffuzu gerçek zamanlı olarak yerel olarak analiz eder.</li>
+            </ul>
+            <p>İzinler yalnızca temel işlevler için kullanılır ve asla pazarlama veya veri paylaşımı için kullanılmaz.</p>
+            <h3>2.4 Üçüncü Taraf Erişimi</h3>
+            <p>
+                Dil ve Konuşma Asistanı, hiçbir veri toplanmadığından üçüncü taraflarla veri paylaşmaz. Uygulama, üçüncü taraf SDK’ları, analiz veya reklam hizmetleri kullanmaz.
+            </p>
+            <h3>2.5 Çocukların Gizliliği</h3>
+            <p>
+                Dil ve Konuşma Asistanı, doğrudan çocuklar için değil, ebeveynler ve uzmanlar için tasarlanmıştır. 13 yaşın altındaki çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun Uygulamayı kullandığını düşünüyorsanız, endişelerinizi gidermek için <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> adresinden bizimle iletişime geçin. Bazı yargı bölgelerinde kullanıcıların en az 16 yaşında olması veya ebeveyn izni alması gerekir.
+            </p>
+            <h3>2.6 Veri Saklama ve Silme</h3>
+            <p>
+                Hiçbir veri toplanmadığından veri saklama söz konusu değildir. Kullanıcı tarafından sağlanan içerikler (örneğin, özel flash kartlar) yerel olarak saklanır ve Uygulama kaldırılarak silinebilir.
+            </p>
+            <h3>2.7 Güvenlik</h3>
+            <p>
+                Tüm içerikler, cihazınızda standart cihaz düzeyi güvenlik önlemleriyle yerel olarak saklanır. SpeeNeeds, Uygulamanın bütünlüğünü korumak için önlemler alır.
+            </p>
+            <h3>2.8 Yargı Bölgesine Özgü Haklar</h3>
+            <p>
+                Dil ve Konuşma Asistanı, GDPR (AB) ve CCPA/CPRA (Kaliforniya) dahil küresel gizlilik yasalarına uygundur. Kişisel veri toplanmadığından, çoğu hak (örneğin, erişim, silme, taşınabilirlik) uygulanabilir değildir. Ancak:
+            </p>
+            <ul>
+                <li><strong>GDPR</strong>: Hiçbir veri tutulmadığını teyit etmek için bizimle iletişime geçebilir veya yerel denetim otoritenize şikayette bulunabilirsiniz.</li>
+                <li><strong>CCPA/CPRA</strong>: Kaliforniya sakinleri, hiçbir kişisel bilginin toplanmadığını veya paylaşılmadığını teyit edebilir. Haklarınızı kullanmak için bizimle iletişime geçin.</li>
+                <li><strong>CalOPPA

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Termos de Uso e Política de Privacidade para o aplicativo Vocalello Comunicação Aumentativa, um aplicativo de comunicação aumentativa e alternativa da SpeeNeeds.">
+    <meta name="keywords" content="Vocalello Comunicação Aumentativa, comunicação aumentativa, termos de uso, política de privacidade, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="Políticas de Vocalello Comunicação Aumentativa">
+    <title>Termos de Uso e Política de Privacidade – Vocalello Comunicação Aumentativa</title>
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 6px 16px rgba(0,0,0,.08);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 16px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 1rem;
+            padding: 10px 14px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px 140px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 800;
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.15rem; }
+        .hero svg {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1200px;
+            margin: -80px auto 80px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 40px;
+            margin-bottom: 40px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.75rem;
+            color: var(--primary-200);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.5rem; }
+        .card h3 {
+            font-size: 1.3rem;
+            color: var(--dark-800);
+            margin: 1.75rem 0 1.25rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 20px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 32px;
+            margin-bottom: 16px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 8px;
+            font-size: 0.55rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.95rem;
+            color: #64748b;
+            padding: 48px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 10px 24px rgba(0,0,0,.1);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 80px 16px 120px; }
+            .hero h1 { font-size: 2.2rem; }
+            .container { padding: 0 16px; margin: -60px auto 60px; }
+            .card { padding: 32px; }
+            nav ul { flex-direction: column; align-items: center; gap: 12px; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.5rem; }
+            .hero p { font-size: 1rem; }
+            .card { padding: 24px; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Seções de Políticas">
+        <ul>
+            <li><a href="#terms">Termos de Uso</a></li>
+            <li><a href="#privacy">Política de Privacidade</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>Termos de Uso e Política de Privacidade</h1>
+        <p>Última atualização: 20 de maio de 2025</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. Termos de Uso -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. Termos de Uso</h2>
+            <h3>1.1 Visão Geral e Escopo</h3>
+            <p>
+                Estes Termos de Uso regem o uso do aplicativo móvel <strong>Vocalello Comunicação Aumentativa</strong> (o “Aplicativo”) fornecido pela <strong>SpeeNeeds</strong> (o “Provedor de Serviços”). O Vocalello Comunicação Aumentativa é um aplicativo de comunicação aumentativa e alternativa (CAA) projetado para indivíduos com desafios de fala ou comunicação e seus cuidadores ou especialistas. Ao acessar ou usar o Aplicativo, você reconhece e concorda em estar vinculado a estes termos.
+            </p>
+            <h3>1.2 Assinaturas e Acesso</h3>
+            <p>
+                O Vocalello Comunicação Aumentativa é gratuito durante um período de teste. Após o término do período de teste, o Aplicativo é completamente bloqueado, sendo necessária uma assinatura para desbloquear todas as funcionalidades. As assinaturas são gerenciadas pela Apple App Store e estão sujeitas aos seus termos e condições. Qualquer plano de assinatura concede acesso total ao Aplicativo sem restrições em funcionalidades específicas.
+            </p>
+            <h3>1.3 Conduta do Usuário</h3>
+            <p>Você concorda em usar o Aplicativo de forma responsável e em conformidade com as leis aplicáveis. As atividades proibidas incluem:</p>
+            <ul>
+                <li>Usar o Aplicativo para qualquer finalidade ilegal ou não autorizada.</li>
+                <li>Tentar realizar engenharia reversa, modificar ou distribuir o Aplicativo ou seu conteúdo.</li>
+                <li>Interferir nas funcionalidades ou recursos de segurança do Aplicativo.</li>
+                <li>Envolver-se em qualquer atividade que prejudique a SpeeNeeds, seus usuários ou terceiros.</li>
+            </ul>
+            <h3>1.4 Propriedade Intelectual</h3>
+            <p>
+                Todo o conteúdo e funcionalidades dentro do Aplicativo, incluindo, mas não se limitando a, telas, designs, quadros de comunicação, símbolos, textos, gráficos, áudio e software, são propriedade intelectual exclusiva da <strong>SpeeNeeds</strong> e estão protegidos pelas leis de propriedade intelectual aplicáveis. As funcionalidades únicas do Vocalello Comunicação Aumentativa são proprietárias, e qualquer imitação, replicação ou adaptação dessas funcionalidades por outros constitui uma violação dos direitos da SpeeNeeds.
+            </p>
+            <p><strong>Sem consentimento prévio por escrito da SpeeNeeds, você não pode:</strong></p>
+            <ul>
+                <li>Copiar, reproduzir ou redistribuir qualquer parte do conteúdo do Aplicativo.</li>
+                <li>Usar as funcionalidades únicas, conceitos ou conteúdo do Aplicativo para desenvolver produtos ou serviços concorrentes.</li>
+                <li>Distribuir ou modificar o conteúdo do Aplicativo em qualquer meio, incluindo formatos digitais ou físicos.</li>
+            </ul>
+            <p>
+                O conteúdo gerado pelo usuário, como símbolos personalizados ou quadros de comunicação, permanece de sua propriedade, mas não deve ser usado para criar trabalhos derivados ou produtos concorrentes. A SpeeNeeds reserva-se o direito de tomar medidas legais por qualquer violação destes termos.
+            </p>
+            <h3>1.5 Rescisão</h3>
+            <p>
+                A SpeeNeeds reserva-se o direito de suspender ou rescindir seu acesso ao Aplicativo a seu exclusivo critério se você violar estes Termos de Uso, adotar conduta prejudicial ou fazer uso indevido do Aplicativo.
+            </p>
+            <h3>1.6 Limitação de Responsabilidade</h3>
+            <p>
+                O Aplicativo é fornecido “como está”, sem garantias de qualquer tipo, expressas ou implícitas. A SpeeNeeds não é responsável por quaisquer danos diretos, indiretos, incidentais ou consequentes decorrentes do uso do Aplicativo, incluindo, mas não se limitando a, perda de dados, lucros ou funcionalidade.
+            </p>
+            <h3>1.7 Resolução de Disputas</h3>
+            <p>
+                Qualquer disputa decorrente do uso do Aplicativo será regida pelas leis da jurisdição onde a SpeeNeeds está incorporada. Você concorda em resolver disputas por meio de negociações de boa-fé ou, se necessário, arbitragem vinculativa.
+            </p>
+            <h3>1.8 Modificações a Estes Termos</h3>
+            <p>
+                A SpeeNeeds pode atualizar estes Termos de Uso periodicamente. A versão mais recente estará disponível nesta página e/ou na lista da Apple App Store. O uso contínuo do Aplicativo após as atualizações constitui aceitação dos termos revisados.
+            </p>
+            <h3>1.9 Contate-nos</h3>
+            <p>
+                Para perguntas ou preocupações sobre estes Termos de Uso, entre em contato conosco em <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> ou via Telegram em <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+
+        <!-- 2. Política de Privacidade -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. Política de Privacidade</h2>
+            <h3>2.1 Coleta de Informações</h3>
+            <p>
+                <strong>O Vocalello Comunicação Aumentativa não coleta nenhum dado</strong> do seu dispositivo. Todos os dados do usuário, incluindo entradas de comunicação e conteúdo personalizado, permanecem no seu dispositivo e não são transmitidos ou compartilhados de forma alguma.
+            </p>
+            <h3>2.2 Operação Offline</h3>
+            <p>
+                O Aplicativo opera completamente offline após a instalação. Todas as funcionalidades, incluindo a criação de símbolos e a gestão de quadros de comunicação, são processadas localmente no seu dispositivo, garantindo que nenhum dado saia do seu dispositivo.
+            </p>
+            <h3>2.3 Permissões e Finalidade</h3>
+            <p>O Aplicativo solicita as seguintes permissões, todas processadas localmente:</p>
+            <ul>
+                <li><strong>Microfone</strong>: Usado para entrada de voz para suportar funções de comunicação.</li>
+                <li><strong>Fotos e Mídia</strong>: Permite adicionar imagens ou símbolos personalizados aos quadros de comunicação, armazenados localmente.</li>
+            </ul>
+            <p>Essas permissões são usadas exclusivamente para funcionalidades principais e nunca são usadas para marketing, análises ou compartilhamento de dados.</p>
+            <h3>2.4 Acesso de Terceiros</h3>
+            <p>
+                Como nenhum dado é coletado, nenhum dado é compartilhado com terceiros. O Aplicativo não integra SDKs de terceiros, ferramentas de análise ou serviços de publicidade.
+            </p>
+            <h3>2.5 Privacidade de Crianças</h3>
+            <p>
+                O Vocalello Comunicação Aumentativa é projetado para indivíduos com desafios de comunicação, seus cuidadores e especialistas, e não é direcionado diretamente a crianças. Não coletamos informações de crianças menores de 13 anos intencionalmente. Se você acredita que uma criança usou o Aplicativo, entre em contato conosco em <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> para abordar qualquer preocupação. Em algumas jurisdições, os usuários devem ter pelo menos 16 anos ou possuir consentimento parental.
+            </p>
+            <h3>2.6 Retenção e Exclusão de Dados</h3>
+            <p>
+                Como nenhum dado é coletado, não há retenção de dados. O conteúdo gerado pelo usuário (por exemplo, símbolos personalizados ou quadros de comunicação) é armazenado localmente no seu dispositivo e pode ser excluído ao desinstalar o Aplicativo.
+            </p>
+            <h3>2.7 Segurança</h3>
+            <p>
+                Todos os dados são processados e armazenados localmente no seu dispositivo, aproveitando as medidas de segurança padrão do dispositivo. A SpeeNeeds implementa salvaguardas para proteger a integridade do Aplicativo e prevenir acesso não autorizado ao seu conteúdo.
+            </p>
+            <h3>2.8 Direitos Específicos por Jurisdição</h3>
+            <p>
+                O Vocalello Comunicação Aumentativa cumpre as leis globais de privacidade, incluindo o Regulamento Geral de Proteção de Dados (GDPR) na UE e a California Consumer Privacy Act (CCPA/CPRA). Como nenhum dado é coletado, a maioria dos direitos de privacidade (por exemplo, acesso, exclusão, portabilidade) não é aplicável. No entanto:
+            </p>
+            <ul>
+                <li><strong>GDPR</strong>: Você pode entrar em contato conosco para confirmar que nenhum dado é retido ou registrar uma reclamação junto à sua autoridade supervisora local.</li>
+                <li><strong>CCPA/CPRA</strong>: Residentes da Califórnia podem confirmar que nenhuma informação é coletada ou compartilhada. Entre em contato conosco para exercer seus direitos.</li>
+                <li><strong>CalOPPA</strong>: O Aplicativo não responde a sinais de “Não Rastrear”, pois não há rastreamento.</li>
+            </ul>
+            <p>
+                Para termos adicionais, consulte o <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Acordo de Licença de Usuário Final Padrão da Apple (EULA)</a>.
+            </p>
+            <h3>2.9 Atualizações da Política</h3>
+            <p>
+                A SpeeNeeds pode atualizar esta Política de Privacidade periodicamente. A versão mais recente estará disponível nesta página e/ou na lista da Apple App Store. O uso contínuo do Aplicativo após as atualizações constitui aceitação da política revisada.
+            </p>
+            <h3>2.10 Acessibilidade</h3>
+            <p>
+                O Vocalello Comunicação Aumentativa é projetado com acessibilidade em mente, suportando funcionalidades como entrada de voz e interfaces personalizáveis para atender às necessidades de diversos usuários. Se você tiver feedback sobre como melhorar a acessibilidade, entre em contato conosco.
+            </p>
+            <h3>2.11 Contate-nos</h3>
+            <p>
+                Para perguntas ou preocupações sobre esta Política de Privacidade, entre em contato conosco em <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> ou via Telegram em <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        © 2025 SpeeNeeds. Todos os direitos reservados.
+    </footer>
+</body>
+</html>

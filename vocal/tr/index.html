@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vocalello Artırılmış İletişim uygulaması için Kullanım Şartları ve Gizlilik Politikası, SpeeNeeds tarafından sunulan artırılmış ve alternatif iletişim uygulaması.">
+    <meta name="keywords" content="Vocalello Artırılmış İletişim, artırılmış iletişim, kullanım şartları, gizlilik politikası, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="Vocalello Artırılmış İletişim Politikaları">
+    <title>Kullanım Şartları ve Gizlilik Politikası – Vocalello Artırılmış İletişim</title>
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8U0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 6px 16px rgba(0,0,0,.08);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 16px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 1rem;
+            padding: 10px 14px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px 140px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 800;
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.15rem; }
+        .hero svg {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1200px;
+            margin: -80px auto 80px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 40px;
+            margin-bottom: 40px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.75rem;
+            color: var(--primary-200);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.5rem; }
+        .card h3 {
+            font-size: 1.3rem;
+            color: var(--dark-800);
+            margin: 1.75rem 0 1.25rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 20px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 32px;
+            margin-bottom: 16px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 8px;
+            font-size: 0.55rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.95rem;
+            color: #64748b;
+            padding: 48px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 10px 24px rgba(0,0,0,.1);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 80px 16px 120px; }
+            .hero h1 { font-size: 2.2rem; }
+            .container { padding: 0 16px; margin: -60px auto 60px; }
+            .card { padding: 32px; }
+            nav ul { flex-direction: column; align-items: center; gap: 12px; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.5rem; }
+            .hero p { font-size: 1rem; }
+            .card { padding: 24px; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Politika Bölümleri">
+        <ul>
+            <li><a href="#terms">Kullanım Şartları</a></li>
+            <li><a href="#privacy">Gizlilik Politikası</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>Kullanım Şartları ve Gizlilik Politikası</h1>
+        <p>Son Güncelleme: 20 Mayıs 2025</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. Kullanım Şartları -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. Kullanım Şartları</h2>
+            <h3>1.1 Genel Bakış ve Kapsam</h3>
+            <p>
+                Bu Kullanım Şartları, <strong>SpeeNeeds</strong> (bundan sonra “Hizmet Sağlayıcı” olarak anılır) tarafından sağlanan <strong>Vocalello Artırılmış İletişim</strong> (bundan sonra “Uygulama” olarak anılır) mobil uygulamasının kullanımını düzenler. Vocalello Artırılmış İletişim, konuşma veya iletişim zorlukları yaşayan bireyler ve onların bakıcıları veya uzmanları için tasarlanmış bir artırılmış ve alternatif iletişim (AAC) uygulamasıdır. Uygulamaya erişerek veya kullanarak, bu şartlara bağlı olmayı kabul etmiş olursunuz.
+            </p>
+            <h3>1.2 Abonelikler ve Erişim</h3>
+            <p>
+                Vocalello Artırılmış İletişim, bir deneme süresi boyunca ücretsizdir. Deneme süresinin sonunda, Uygulama tamamen kilitlenir ve tüm özelliklere erişim için abonelik gereklidir. Abonelikler Apple App Store üzerinden yönetilir ve onların şart ve koşullarına tabidir. Herhangi bir abonelik planı, belirli özelliklerde kısıtlama olmaksızın Uygulamanın tamamına tam erişim sağlar.
+            </p>
+            <h3>1.3 Kullanıcı Davranışı</h3>
+            <p>Uygulamayı sorumlu bir şekilde ve geçerli yasalara uygun olarak kullanmayı taahhüt edersiniz. Yasaklanan faaliyetler şunlardır:</p>
+            <ul>
+                <li>Uygulamayı yasa dışı veya yetkisiz amaçlarla kullanmak.</li>
+                <li>Uygulamanın veya içeriğinin tersine mühendislik yapmaya, değiştirmeye veya dağıtımını yapmaya çalışmak.</li>
+                <li>Uygulamanın işlevselliğine veya güvenlik özelliklerine müdahale etmek.</li>
+                <li>SpeeNeeds, kullanıcıları veya üçüncü taraflara zarar verebilecek herhangi bir faaliyetle uğraşmak.</li>
+            </ul>
+            <h3>1.4 Fikri Mülkiyet</h3>
+            <p>
+                Uygulama içindeki tüm içerik ve işlevler, bunlarla sınırlı olmamak üzere ekranlar, tasarımlar, iletişim panoları, semboller, metinler, grafikler, ses ve yazılım, <strong>SpeeNeeds</strong>'in münhasır fikri mülkiyetidir ve geçerli fikri mülkiyet yasalarıyla korunmaktadır. Vocalello Artırılmış İletişim’in benzersiz özellikleri tescillidir ve bu özelliklerin başkaları tarafından taklit edilmesi, çoğaltılması veya uyarlanması SpeeNeeds’in haklarının ihlalini teşkil eder.
+            </p>
+            <p><strong>SpeeNeeds’in önceden yazılı izni olmadan şunları yapamazsınız:</strong></p>
+            <ul>
+                <li>Uygulama içeriğinin herhangi bir bölümünü kopyalamak, çoğaltmak veya yeniden dağıtmak.</li>
+                <li>Uygulamanın benzersiz özelliklerini, konseptlerini veya içeriğini rakip ürün veya hizmetler geliştirmek için kullanmak.</li>
+                <li>Uygulama içeriğini dijital veya fiziksel formatlar da dahil olmak üzere herhangi bir ortamda dağıtmak veya değiştirmek.</li>
+            </ul>
+            <p>
+                Kullanıcı tarafından oluşturulan içerik, örneğin özel semboller veya iletişim panoları, sizin mülkiyetinizde kalır, ancak türetilmiş çalışmalar veya rakip ürünler oluşturmak için kullanılamaz. SpeeNeeds, bu şartların ihlali durumunda yasal işlem başlatma hakkını saklı tutar.
+            </p>
+            <h3>1.5 Fesih</h3>
+            <p>
+                SpeeNeeds, bu Kullanım Şartlarını ihlal etmeniz, zararlı davranışlarda bulunmanız veya Uygulamayı kötüye kullanmanız durumunda, kendi takdirine bağlı olarak Uygulamaya erişiminizi askıya alma veya feshetme hakkını saklı tutar.
+            </p>
+            <h3>1.6 Sorumluluğun Sınırlandırılması</h3>
+            <p>
+                Uygulama, açık veya zımni hiçbir garanti olmaksızın “olduğu gibi” sağlanır. SpeeNeeds, Uygulamanın kullanımından kaynaklanan doğrudan, dolaylı, tesadüfi veya sonuçsal zararlardan, bunlarla sınırlı olmamak üzere veri kaybı, kâr kaybı veya işlevsellik kaybından sorumlu değildir.
+            </p>
+            <h3>1.7 Uyuşmazlıkların Çözümü</h3>
+            <p>
+                Uygulamanın kullanımından kaynaklanan herhangi bir uyuşmazlık, SpeeNeeds’in kurulduğu yargı bölgesinin yasalarına tabidir. Uyuşmazlıkları iyi niyetle müzakereler yoluyla veya gerekirse bağlayıcı tahkim yoluyla çözmeyi kabul edersiniz.
+            </p>
+            <h3>1.8 Bu Şartlarda Değişiklik</h3>
+            <p>
+                SpeeNeeds, bu Kullanım Şartlarını periyodik olarak güncelleyebilir. En son sürüm bu sayfada ve/veya Apple App Store listesinde mevcut olacaktır. Güncellemelerden sonra Uygulamayı kullanmaya devam etmeniz, revize edilmiş şartları kabul ettiğiniz anlamına gelir.
+            </p>
+            <h3>1.9 Bize Ulaşın</h3>
+            <p>
+                Bu Kullanım Şartları hakkında sorularınız veya endişeleriniz için lütfen <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> adresinden veya Telegram üzerinden <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a> adresinden bize ulaşın.
+            </p>
+        </section>
+
+        <!-- 2. Gizlilik Politikası -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. Gizlilik Politikası</h2>
+            <h3>2.1 Bilgi Toplama</h3>
+            <p>
+                <strong>Vocalello Artırılmış İletişim, cihazınızdan hiçbir veri toplamaz</strong>. İletişim girişleri ve özelleştirilmiş içerik de dahil olmak üzere tüm kullanıcı verileri cihazınızda kalır ve hiçbir şekilde iletilmez veya paylaşılmaz.
+            </p>
+            <h3>2.2 Çevrimdışı İşlem</h3>
+            <p>
+                Uygulama, kurulumdan sonra tamamen çevrimdışı çalışır. Sembol oluşturma ve iletişim panolarının yönetimi de dahil olmak üzere tüm işlevler, cihazınızda yerel olarak işlenir ve hiçbir verinin cihazınızdan çıkmaması sağlanır.
+            </p>
+            <h3>2.3 İzinler ve Amaç</h3>
+            <p>Uygulama, tamamen yerel olarak işlenen aşağıdaki izinleri talep eder:</p>
+            <ul>
+                <li><strong>Mikrofon</strong>: İletişim işlevlerini desteklemek için ses girişi için kullanılır.</li>
+                <li><strong>Fotoğraflar ve Medya</strong>: İletişim panolarına yerel olarak depolanan özel görüntüler veya semboller eklemeye olanak tanır.</li>
+            </ul>
+            <p>Bu izinler yalnızca temel işlevler için kullanılır ve asla pazarlama, analiz veya veri paylaşımı için kullanılmaz.</p>
+            <h3>2.4 Üçüncü Taraf Erişimi</h3>
+            <p>
+                Hiçbir veri toplanmadığından, üçüncü taraflarla veri paylaşılmaz. Uygulama, üçüncü taraf SDK’ları, analiz araçları veya reklam hizmetlerini entegre etmez.
+            </p>
+            <h3>2.5 Çocukların Gizliliği</h3>
+            <p>
+                Vocalello Artırılmış İletişim, iletişim zorlukları yaşayan bireyler, bakıcıları ve uzmanlar için tasarlanmıştır ve doğrudan çocuklara yönelik değildir. 13 yaşın altındaki çocuklardan bilerek bilgi toplamayız. Bir çocuğun Uygulamayı kullandığını düşünüyorsanız, herhangi bir endişeyi gidermek için lütfen <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> adresinden bize ulaşın. Bazı yargı bölgelerinde kullanıcıların en az 16 yaşında olması veya ebeveyn izni olması gerekir.
+            </p>
+            <h3>2.6 Verilerin Saklanması ve Silinmesi</h3>
+            <p>
+                Hiçbir veri toplanmadığından, veri saklama yoktur. Kullanıcı tarafından oluşturulan içerik (örneğin, özel semboller veya iletişim panoları) cihazınızda yerel olarak saklanır ve Uygulamayı kaldırarak silinebilir.
+            </p>
+            <h3>2.7 Güvenlik</h3>
+            <p>
+                Tüm veriler, cihazınızın standart güvenlik önlemlerinden yararlanılarak cihazınızda yerel olarak işlenir ve saklanır. SpeeNeeds, Uygulamanın bütünlüğünü korumak ve içeriğine yetkisiz erişimi önlemek için önlemler uygular.
+            </p>
+            <h3>2.8 Yargı Bölgesine Özgü Haklar</h3>
+            <p>
+                Vocalello Artırılmış İletişim, AB’de Genel Veri Koruma Tüzüğü (GDPR) ve California Tüketici Gizlilik Yasası (CCPA/CPRA) dahil olmak üzere küresel gizlilik yasalarına uygundur. Hiçbir veri toplanmadığından, gizlilik haklarının çoğu (örneğin, erişim, silme, taşınabilirlik) uygulanabilir değildir. Ancak:
+            </p>
+            <ul>
+                <li><strong>GDPR</strong>: Verilerin saklanmadığını doğrulamak için bizimle iletişime geçebilir veya yerel denetim otoritenize şikayette bulunabilirsiniz.</li>
+                <li><strong>CCPA/CPRA</strong>: Kaliforniya sakinleri, hiçbir bilginin toplanmadığını veya paylaşılmadığını doğrulayabilir. Haklarınızı kullanmak için bizimle iletişime geçin.</li>
+                <li><strong>CalOPPA</strong>: Uygulama, izleme yapılmadığından “İzleme Yapma” sinyallerine yanıt vermez.</li>
+            </ul>
+            <p>
+                Ek şartlar için lütfen <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standart Son Kullanıcı Lisans Sözleşmesi (EULA)</a>’yı inceleyin.
+            </p>
+            <h3>2.9 Politika Güncellemeleri</h3>
+            <p>
+                SpeeNeeds, bu Gizlilik Politikasını periyodik olarak güncelleyebilir. En son sürüm bu sayfada ve/veya Apple App Store listesinde mevcut olacaktır. Güncellemelerden sonra Uygulamayı kullanmaya devam etmeniz, revize edilmiş politikayı kabul ettiğiniz anlamına gelir.
+            </p>
+            <h3>2.10 Erişilebilirlik</h3>
+            <p>
+                Vocalello Artırılmış İletişim, ses girişi ve özelleştirilebilir arayüzler gibi özellikleri destekleyerek farklı kullanıcı ihtiyaçlarını karşılamak için erişilebilirlik göz önünde bulundurularak tasarlanmıştır. Erişilebilirliği iyileştirme konusunda geri bildiriminiz varsa, lütfen bizimle iletişime geçin.
+            </p>
+            <h3>2.11 Bize Ulaşın</h3>
+            <p>
+                Bu Gizlilik Politikası hakkında sorularınız veya endişeleriniz için lütfen <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> adresinden veya Telegram üzerinden <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a> adresinden bize ulaşın.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        © 2025 SpeeNeeds. Tüm hakları saklıdır.
+    </footer>
+</body>
+</html>

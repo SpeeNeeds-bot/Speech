@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gebruiksvoorwaarden en Privacybeleid voor de Vocalello Versterkte Communicatie app, een augmentatieve en alternatieve communicatie-app van SpeeNeeds.">
+    <meta name="keywords" content="Vocalello Versterkte Communicatie, augmentatieve communicatie, gebruiksvoorwaarden, privacybeleid, SpeeNeeds">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-title" content="Beleid van Vocalello Versterkte Communicatie">
+    <title>Gebruiksvoorwaarden en Privacybeleid – Vocalello Versterkte Communicatie</title>
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8U0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERL0VvQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-100: #0055cc;
+            --primary-200: #003d99;
+            --grey-100: #f8fafc;
+            --grey-200: #e2e8f0;
+            --grey-700: #334155;
+            --dark-800: #1e293b;
+            --radius: 12px;
+            --shadow: 0 6px 16px rgba(0,0,0,.08);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--grey-700);
+            background: var(--grey-100);
+            font-size: 16px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0,0,0,.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 16px 24px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+            justify-content: center;
+        }
+        nav a {
+            color: var(--grey-700);
+            text-decoration: none;
+            font-size: 1rem;
+            padding: 10px 14px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        nav a:hover, nav a:focus {
+            background: var(--grey-200);
+            color: var(--primary-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-100), #00aaff);
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px 140px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-weight: 800;
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            margin-bottom: 0.75rem;
+        }
+        .hero p { opacity: 0.9; font-size: 1.15rem; }
+        .hero svg {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            fill: #fff;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1200px;
+            margin: -80px auto 80px;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 40px;
+            margin-bottom: 40px;
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.75rem;
+            color: var(--primary-200);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .card h2 i { font-size: 1.5rem; }
+        .card h3 {
+            font-size: 1.3rem;
+            color: var(--dark-800);
+            margin: 1.75rem 0 1.25rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0 20px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 32px;
+            margin-bottom: 16px;
+        }
+        ul li::before {
+            content: "\f111";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 8px;
+            font-size: 0.55rem;
+            color: var(--primary-100);
+        }
+        a {
+            color: var(--primary-100);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover, a:focus {
+            color: var(--primary-200);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.95rem;
+            color: #64748b;
+            padding: 48px 20px;
+            background: var(--grey-100);
+        }
+
+        /* Hover Effects */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 10px 24px rgba(0,0,0,.1);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { padding: 80px 16px 120px; }
+            .hero h1 { font-size: 2.2rem; }
+            .container { padding: 0 16px; margin: -60px auto 60px; }
+            .card { padding: 32px; }
+            nav ul { flex-direction: column; align-items: center; gap: 12px; }
+        }
+        @media (max-width: 480px) {
+            .card h2 { font-size: 1.5rem; }
+            .hero p { font-size: 1rem; }
+            .card { padding: 24px; }
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Secties van het Beleid">
+        <ul>
+            <li><a href="#terms">Gebruiksvoorwaarden</a></li>
+            <li><a href="#privacy">Privacybeleid</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <h1>Gebruiksvoorwaarden en Privacybeleid</h1>
+        <p>Laatst bijgewerkt: 20 mei 2025</p>
+        <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+            <path d="M0,10 C120,80 380,0 500,60 L500,0 L0,0 Z" fill="#ffffff"></path>
+        </svg>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+        <!-- 1. Gebruiksvoorwaarden -->
+        <section class="card" id="terms">
+            <h2><i class="fa-solid fa-file-contract"></i> 1. Gebruiksvoorwaarden</h2>
+            <h3>1.1 Overzicht en Toepassingsgebied</h3>
+            <p>
+                Deze Gebruiksvoorwaarden regelen het gebruik van de mobiele applicatie <strong>Vocalello Versterkte Communicatie</strong> (hierna de “App” genoemd) die wordt aangeboden door <strong>SpeeNeeds</strong> (hierna de “Dienstverlener” genoemd). Vocalello Versterkte Communicatie is een app voor augmentatieve en alternatieve communicatie (AAC) ontworpen voor personen met spraak- of communicatieproblemen en hun verzorgers of specialisten. Door toegang te krijgen tot of gebruik te maken van de App, erken je en ga je ermee akkoord gebonden te zijn aan deze voorwaarden.
+            </p>
+            <h3>1.2 Abonnementen en Toegang</h3>
+            <p>
+                Vocalello Versterkte Communicatie is gratis tijdens een proefperiode. Na afloop van de proefperiode wordt de App volledig vergrendeld en is een abonnement vereist om alle functies te ontgrendelen. Abonnementen worden beheerd via de Apple App Store en zijn onderworpen aan hun voorwaarden. Elk abonnementsplan biedt volledige toegang tot de gehele App zonder beperkingen op specifieke functies.
+            </p>
+            <h3>1.3 Gedrag van Gebruikers</h3>
+            <p>Je verbindt je ertoe de App op een verantwoorde manier en in overeenstemming met de toepasselijke wetten te gebruiken. Verboden activiteiten omvatten:</p>
+            <ul>
+                <li>Het gebruik van de App voor illegale of ongeoorloofde doeleinden.</li>
+                <li>Het proberen om reverse-engineering, wijziging of distributie van de App of de inhoud ervan uit te voeren.</li>
+                <li>Het verstoren van de functionaliteiten of beveiligingsfuncties van de App.</li>
+                <li>Het deelnemen aan activiteiten die schade toebrengen aan SpeeNeeds, haar gebruikers of derden.</li>
+            </ul>
+            <h3>1.4 Intellectueel Eigendom</h3>
+            <p>
+                Alle inhoud en functies binnen de App, inclusief maar niet beperkt tot schermen, ontwerpen, communicatieborden, symbolen, teksten, grafieken, audio en software, zijn het exclusieve intellectuele eigendom van <strong>SpeeNeeds</strong> en worden beschermd door de toepasselijke wetten inzake intellectueel eigendom. De unieke functies van Vocalello Versterkte Communicatie zijn eigendom van SpeeNeeds, en elke imitatie, replicatie of aanpassing van deze functies door anderen vormt een inbreuk op de rechten van SpeeNeeds.
+            </p>
+            <p><strong>Zonder voorafgaande schriftelijke toestemming van SpeeNeeds mag je niet:</strong></p>
+            <ul>
+                <li>Enig deel van de inhoud van de App kopiëren, reproduceren of herdistribueren.</li>
+                <li>De unieke functies, concepten of inhoud van de App gebruiken om concurrerende producten of diensten te ontwikkelen.</li>
+                <li>De inhoud van de App distribueren of wijzigen in enig medium, inclusief digitale of fysieke formaten.</li>
+            </ul>
+            <p>
+                Door de gebruiker gegenereerde inhoud, zoals aangepaste symbolen of communicatieborden, blijft jouw eigendom, maar mag niet worden gebruikt om afgeleide werken of concurrerende producten te creëren. SpeeNeeds behoudt zich het recht voor om juridische stappen te ondernemen bij overtreding van deze voorwaarden.
+            </p>
+            <h3>1.5 Beëindiging</h3>
+            <p>
+                SpeeNeeds behoudt zich het recht voor om jouw toegang tot de App naar eigen goeddunken op te schorten of te beëindigen als je deze Gebruiksvoorwaarden schendt, schadelijk gedrag vertoont of de App misbruikt.
+            </p>
+            <h3>1.6 Beperking van Aansprakelijkheid</h3>
+            <p>
+                De App wordt aangeboden “zoals deze is” zonder enige garanties, expliciet of impliciet. SpeeNeeds is niet aansprakelijk voor enige directe, indirecte, incidentele of gevolgsschade die voortvloeit uit jouw gebruik van de App, inclusief maar niet beperkt tot verlies van gegevens, winst of functionaliteit.
+            </p>
+            <h3>1.7 Geschillenbeslechting</h3>
+            <p>
+                Elk geschil dat voortvloeit uit jouw gebruik van de App wordt beheerst door de wetten van de jurisdictie waarin SpeeNeeds is opgericht. Je stemt ermee in om geschillen op te lossen door middel van onderhandelingen te goeder trouw of, indien nodig, bindende arbitrage.
+            </p>
+            <h3>1.8 Wijzigingen in deze Voorwaarden</h3>
+            <p>
+                SpeeNeeds kan deze Gebruiksvoorwaarden periodiek bijwerken. De meest recente versie is beschikbaar op deze pagina en/of in de lijst van de Apple App Store. Voortgezet gebruik van de App na updates betekent acceptatie van de herziene voorwaarden.
+            </p>
+            <h3>1.9 Contacteer Ons</h3>
+            <p>
+                Voor vragen of zorgen over deze Gebruiksvoorwaarden kun je contact met ons opnemen via <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> of via Telegram op <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+
+        <!-- 2. Privacybeleid -->
+        <section class="card" id="privacy">
+            <h2><i class="fa-solid fa-lock"></i> 2. Privacybeleid</h2>
+            <h3>2.1 Verzameling van Informatie</h3>
+            <p>
+                <strong>Vocalello Versterkte Communicatie verzamelt geen gegevens</strong> van jouw apparaat. Alle gebruikersgegevens, inclusief communicatie-invoer en aangepaste inhoud, blijven op jouw apparaat en worden op geen enkele manier verzonden of gedeeld.
+            </p>
+            <h3>2.2 Offline Werking</h3>
+            <p>
+                De App werkt volledig offline na installatie. Alle functionaliteiten, inclusief het maken van symbolen en het beheren van communicatieborden, worden lokaal op jouw apparaat verwerkt, zodat geen gegevens jouw apparaat verlaten.
+            </p>
+            <h3>2.3 Toestemmingen en Doel</h3>
+            <p>De App vraagt de volgende toestemmingen, die allemaal lokaal worden verwerkt:</p>
+            <ul>
+                <li><strong>Microfoon</strong>: Gebruikt voor spraakinvoer om communicatiefunctionaliteiten te ondersteunen.</li>
+                <li><strong>Foto’s en Media</strong>: Maakt het mogelijk om aangepaste afbeeldingen of symbolen toe te voegen aan communicatieborden, lokaal opgeslagen.</li>
+            </ul>
+            <p>Deze toestemmingen worden uitsluitend gebruikt voor kernfunctionaliteiten en worden nooit gebruikt voor marketing, analyse of gegevensdeling.</p>
+            <h3>2.4 Toegang door Derden</h3>
+            <p>
+                Omdat er geen gegevens worden verzameld, worden er geen gegevens gedeeld met derden. De App integreert geen SDK’s van derden, analysetools of advertentiediensten.
+            </p>
+            <h3>2.5 Privacy van Kinderen</h3>
+            <p>
+                Vocalello Versterkte Communicatie is ontworpen voor personen met communicatieproblemen, hun verzorgers en specialisten, en is niet direct gericht op kinderen. We verzamelen niet bewust informatie van kinderen onder de 13 jaar. Als je denkt dat een kind de App heeft gebruikt, neem dan contact met ons op via <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> om eventuele zorgen aan te pakken. In sommige jurisdicties moeten gebruikers minimaal 16 jaar oud zijn of ouderlijke toestemming hebben.
+            </p>
+            <h3>2.6 Bewaring en Verwijdering van Gegevens</h3>
+            <p>
+                Omdat er geen gegevens worden verzameld, is er geen gegevensbewaring. Door de gebruiker gegenereerde inhoud (bijvoorbeeld aangepaste symbolen of communicatieborden) wordt lokaal op jouw apparaat opgeslagen en kan worden verwijderd door de App te verwijderen.
+            </p>
+            <h3>2.7 Beveiliging</h3>
+            <p>
+                Alle gegevens worden lokaal op jouw apparaat verwerkt en opgeslagen, gebruikmakend van de standaard beveiligingsmaatregelen van het apparaat. SpeeNeeds implementeert beveiligingen om de integriteit van de App te beschermen en ongeoorloofde toegang tot de inhoud te voorkomen.
+            </p>
+            <h3>2.8 Rechten Specifiek per Jurisdictie</h3>
+            <p>
+                Vocalello Versterkte Communicatie voldoet aan wereldwijde privacywetten, waaronder de Algemene Verordening Gegevensbescherming (AVG) in de EU en de California Consumer Privacy Act (CCPA/CPRA). Omdat er geen gegevens worden verzameld, zijn de meeste privacyrechten (bijvoorbeeld toegang, verwijdering, overdraagbaarheid) niet van toepassing. Echter:
+            </p>
+            <ul>
+                <li><strong>AVG</strong>: Je kunt contact met ons opnemen om te bevestigen dat er geen gegevens worden bewaard of een klacht indienen bij jouw lokale toezichthoudende autoriteit.</li>
+                <li><strong>CCPA/CPRA</strong>: Inwoners van Californië kunnen bevestigen dat er geen informatie wordt verzameld of gedeeld. Neem contact met ons op om jouw rechten uit te oefenen.</li>
+                <li><strong>CalOPPA</strong>: De App reageert niet op “Do Not Track”-signalen, omdat er geen tracking plaatsvindt.</li>
+            </ul>
+            <p>
+                Voor aanvullende voorwaarden, raadpleeg de <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Standaard Eindgebruikerslicentieovereenkomst van Apple (EULA)</a>.
+            </p>
+            <h3>2.9 Updates van het Beleid</h3>
+            <p>
+                SpeeNeeds kan dit Privacybeleid periodiek bijwerken. De meest recente versie is beschikbaar op deze pagina en/of in de lijst van de Apple App Store. Voortgezet gebruik van de App na updates betekent acceptatie van het herziene beleid.
+            </p>
+            <h3>2.10 Toegankelijkheid</h3>
+            <p>
+                Vocalello Versterkte Communicatie is ontworpen met toegankelijkheid in gedachten, met ondersteuning voor functies zoals spraakinvoer en aanpasbare interfaces om tegemoet te komen aan de behoeften van diverse gebruikers. Als je feedback hebt over het verbeteren van de toegankelijkheid, neem dan contact met ons op.
+            </p>
+            <h3>2.11 Contacteer Ons</h3>
+            <p>
+                Voor vragen of zorgen over dit Privacybeleid kun je contact met ons opnemen via <a href="mailto:SpeeNeeds@takhatoby.com">SpeeNeeds@takhatoby.com</a> of via Telegram op <a href="https://t.me/SpeeNeeds" target="_blank" rel="noopener">t.me/SpeeNeeds</a>.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        © 2025 SpeeNeeds. Alle rechten voorbehouden.
+    </footer>
+</body>
+</html>
